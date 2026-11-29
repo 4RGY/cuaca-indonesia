@@ -1,57 +1,66 @@
 # Prakiraan Cuaca Indonesia
 
-Analisis 19 kota, 392 slot prakiraan 3 jam (28 Nov 2026 sampai 30 Nov 2026). Sumber: API prakiraan cuaca BMKG. Dibuat 2026-11-28 03:21 UTC.
+Analisis 19 kota, 399 slot prakiraan 3 jam (29 Nov 2026 sampai 1 Des 2026). Sumber: API prakiraan cuaca BMKG. Dibuat 2026-11-29 02:14 UTC.
 
 ## Angka kunci
 
-- Paling basah: **Pekanbaru** dengan 62.3 mm dalam 63 jam.
-- Paling kering: **Jayapura** dengan 2.9 mm.
-- Suhu tertinggi: **Pontianak** 33 C.
-- Suhu terendah: **Bandung** 20 C.
-- Rentang suhu antar kota: 13.0 C (selisih harian rata-rata 6.6 C).
+- Paling basah: **Bandung** dengan 36.2 mm dalam 63 jam.
+- Paling kering: **Ambon** dengan 3.0 mm.
+- Suhu tertinggi: **Kupang** 34 C.
+- Suhu terendah: **Bandung** 19 C.
+- Rentang suhu antar kota: 15.0 C (selisih harian rata-rata 6.5 C).
 - Kota tanpa hujan sama sekali: 0 dari 19.
 
 ## Ringkasan per kota
 
 | Kota | Hujan 63 jam (mm) | Jam hujan | Slot lebat | Suhu (C) | RH (%) | Angin maks (km/jam) | Kondisi dominan |
 |---|---|---|---|---|---|---|---|
-| Pekanbaru | 62.3 | 48 | 0 | 24-30 | 92 | 10.3 | Hujan Ringan |
-| Bandung | 29.0 | 36 | 0 | 20-30 | 90 | 6.8 | Berawan |
-| Medan | 23.9 | 57 | 0 | 23-30 | 90 | 6.0 | Hujan Ringan |
-| Palembang | 23.4 | 48 | 0 | 24-31 | 91 | 12.1 | Berawan |
-| Pontianak | 22.0 | 48 | 0 | 24-33 | 93 | 11.7 | Berawan |
-| Surabaya | 19.9 | 57 | 0 | 25-32 | 84 | 13.9 | Hujan Ringan |
-| Semarang | 19.7 | 33 | 0 | 25-31 | 86 | 10.7 | Berawan |
-| Bandar Lampung | 18.5 | 51 | 0 | 24-32 | 89 | 13.2 | Berawan |
-| Padang | 17.5 | 51 | 0 | 25-28 | 85 | 10.2 | Berawan |
-| Mataram | 16.8 | 42 | 0 | 24-31 | 88 | 27.8 | Hujan Ringan |
-| Jakarta Pusat | 14.1 | 39 | 0 | 24-31 | 86 | 8.0 | Berawan |
-| Banda Aceh | 7.8 | 39 | 0 | 24-29 | 88 | 14.6 | Berawan |
-| Denpasar | 7.5 | 45 | 0 | 25-31 | 85 | 15.7 | Cerah |
-| Ambon | 7.0 | 21 | 0 | 25-32 | 81 | 10.2 | Berawan |
-| Balikpapan | 5.7 | 30 | 0 | 25-30 | 84 | 13.9 | Berawan |
-| Makassar | 5.4 | 18 | 0 | 26-33 | 84 | 10.9 | Berawan |
-| Kupang | 3.6 | 30 | 0 | 25-33 | 79 | 12.6 | Cerah Berawan |
-| Manado | 3.2 | 27 | 0 | 25-30 | 80 | 8.2 | Cerah |
-| Jayapura | 2.9 | 36 | 0 | 23-29 | 85 | 16.4 | Cerah |
+| Bandung | 36.2 | 33 | 0 | 19-27 | 88 | 43.5 | Berawan |
+| Medan | 24.4 | 60 | 0 | 24-30 | 90 | 6.9 | Hujan Ringan |
+| Semarang | 21.3 | 33 | 0 | 25-30 | 86 | 11.4 | Hujan Ringan |
+| Pekanbaru | 17.8 | 48 | 0 | 24-30 | 91 | 7.7 | Berawan |
+| Palembang | 14.9 | 51 | 0 | 24-30 | 89 | 11.2 | Berawan |
+| Padang | 14.5 | 54 | 0 | 25-28 | 85 | 9.3 | Berawan |
+| Jakarta Pusat | 13.9 | 45 | 0 | 24-30 | 87 | 8.7 | Berawan |
+| Bandar Lampung | 13.2 | 45 | 0 | 23-30 | 89 | 9.2 | Berawan |
+| Kupang | 12.2 | 30 | 0 | 25-34 | 83 | 14.0 | Cerah |
+| Banda Aceh | 11.6 | 51 | 0 | 24-28 | 89 | 6.5 | Berawan |
+| Manado | 10.8 | 27 | 0 | 25-30 | 83 | 9.6 | Cerah |
+| Surabaya | 10.7 | 51 | 0 | 24-33 | 82 | 18.5 | Berawan |
+| Pontianak | 9.7 | 36 | 0 | 24-33 | 91 | 8.2 | Berawan |
+| Denpasar | 6.7 | 30 | 0 | 24-34 | 84 | 27.8 | Cerah |
+| Jayapura | 6.2 | 48 | 0 | 24-29 | 88 | 16.6 | Cerah Berawan |
+| Mataram | 5.1 | 45 | 0 | 24-31 | 84 | 13.4 | Berawan |
+| Balikpapan | 4.5 | 21 | 0 | 26-30 | 82 | 12.9 | Cerah |
+| Makassar | 3.1 | 36 | 0 | 25-30 | 81 | 9.0 | Berawan |
+| Ambon | 3.0 | 21 | 0 | 24-34 | 81 | 9.3 | Cerah |
 
 ## Kondisi yang diprediksi
 
 | Kondisi | Slot | Porsi (%) | Jumlah kota |
 |---|---|---|---|
-| Berawan | 138 | 35.2 | 19 |
-| Hujan Ringan | 79 | 20.2 | 16 |
-| Cerah | 73 | 18.6 | 15 |
-| Cerah Berawan | 65 | 16.6 | 18 |
-| Udara Kabur | 22 | 5.6 | 5 |
-| Hujan Sedang | 8 | 2.0 | 3 |
-| Hujan Petir | 5 | 1.3 | 3 |
-| Hujan Lebat | 1 | 0.3 | 1 |
-| Kabut/Asap | 1 | 0.3 | 1 |
+| Berawan | 135 | 33.8 | 16 |
+| Cerah | 98 | 24.6 | 15 |
+| Hujan Ringan | 77 | 19.3 | 17 |
+| Cerah Berawan | 69 | 17.3 | 19 |
+| Udara Kabur | 13 | 3.3 | 5 |
+| Hujan Petir | 3 | 0.8 | 1 |
+| Hujan Sedang | 3 | 0.8 | 1 |
+| Petir | 1 | 0.3 | 1 |
 
 ## Peringatan dini
 
-Tidak ada slot yang melewati ambang pada horizon prakiraan ini.
+Slot yang melewati ambang hujan lebat (>= 20 mm/3 jam), angin kencang (>= 30 km/jam), atau suhu ekstrem (>= 34 C):
+
+- **Bandung** 30 Nov 15:00: angin 44 km/jam (Hujan Sedang)
+- **Bandung** 30 Nov 12:00: angin 40 km/jam (Hujan Sedang)
+- **Bandung** 29 Nov 15:00: angin 37 km/jam (Hujan Sedang)
+- **Denpasar** 29 Nov 13:00: suhu 34 C (Berawan)
+- **Denpasar** 30 Nov 13:00: suhu 34 C (Cerah)
+- **Denpasar** 01 Dec 13:00: suhu 34 C (Cerah)
+- **Ambon** 30 Nov 14:00: suhu 34 C (Cerah Berawan)
+- **Kupang** 01 Dec 11:00: suhu 34 C (Hujan Petir)
+- **Kupang** 01 Dec 14:00: suhu 34 C (Petir)
 
 ## Gambar
 
