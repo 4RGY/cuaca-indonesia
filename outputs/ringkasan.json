@@ -1,20 +1,20 @@
 {
-  "dibuat_utc": "2026-12-03 21:02 UTC",
+  "dibuat_utc": "2026-12-04 10:41 UTC",
   "periode_mulai": "4 Des 2026",
   "periode_selesai": "6 Des 2026",
-  "horizon_jam": 51,
+  "horizon_jam": 54,
   "jumlah_kota": 19,
-  "jumlah_slot": 323,
+  "jumlah_slot": 346,
   "terbasah": [
-    "Pontianak",
-    18.0
+    "Semarang",
+    32.9
   ],
   "terkering": [
-    "Jayapura",
-    1.0
+    "Ambon",
+    1.3
   ],
   "terpanas": [
-    "Surabaya",
+    "Kupang",
     36.0
   ],
   "terdingin": [
@@ -22,5 +22,5 @@
     19.0
   ],
   "kota_tanpa_hujan": 0,
-  "peringatan": 5
+  "peringatan": 7
 }
