@@ -1,26 +1,26 @@
 {
-  "dibuat_utc": "2026-12-06 02:26 UTC",
-  "periode_mulai": "6 Des 2026",
-  "periode_selesai": "8 Des 2026",
+  "dibuat_utc": "2026-12-07 02:40 UTC",
+  "periode_mulai": "7 Des 2026",
+  "periode_selesai": "9 Des 2026",
   "horizon_jam": 63,
   "jumlah_kota": 19,
   "jumlah_slot": 397,
   "terbasah": [
-    "Bandung",
-    33.0
+    "Bandar Lampung",
+    17.4
   ],
   "terkering": [
-    "Denpasar",
-    3.1
+    "Kupang",
+    0.5
   ],
   "terpanas": [
-    "Surabaya",
+    "Semarang",
     34.0
   ],
   "terdingin": [
     "Bandung",
-    19.0
+    20.0
   ],
   "kota_tanpa_hujan": 0,
-  "peringatan": 8
+  "peringatan": 2
 }
