@@ -1,20 +1,20 @@
 kota,provinsi,kecamatan,curah_total_mm,slot_hujan,slot_lebat,suhu_maks,suhu_min,suhu_terasa_maks,kelembapan_rata,angin_maks,kondisi_dominan,jumlah_slot,jam_hujan,selisih_suhu
-Bandung,Jawa Barat,Sukasari,26.3,14,0,27,19,31.0,91.0,6.4,Hujan Ringan,18,42,8
-Ambon,Maluku,Nusaniwe,17.5,10,0,30,25,35.4,87.0,12.5,Cerah,17,30,5
-Bandar Lampung,Lampung,Kedaton,12.8,14,0,30,24,35.8,92.0,7.4,Hujan Ringan,18,42,6
-Surabaya,Jawa Timur,Karang Pilang,12.5,14,0,35,25,38.2,89.0,27.8,Hujan Ringan,18,42,10
-Jakarta Pusat,DKI Jakarta,Gambir,11.7,16,0,30,25,35.7,86.0,8.8,Berawan,18,48,5
-Semarang,Jawa Tengah,Semarang Tengah,10.9,13,0,32,26,35.1,85.0,18.8,Berawan,18,39,6
-Pekanbaru,Riau,Sukajadi,9.7,14,0,30,24,36.0,91.0,7.8,Berawan,18,42,6
-Padang,Sumatera Barat,Padang Selatan,8.5,15,0,28,25,33.2,85.0,7.6,Berawan,18,45,3
-Makassar,Sulawesi Selatan,Mariso,8.1,10,0,31,26,35.0,84.0,16.7,Cerah Berawan,18,30,5
-Palembang,Sumatera Selatan,Ilir Barat Dua,6.5,16,0,32,24,38.5,90.0,8.3,Berawan,18,48,8
-Pontianak,Kalimantan Barat,Pontianak Selatan,6.5,10,0,32,24,38.4,92.0,6.5,Berawan,18,30,8
-Mataram,Nusa Tenggara Barat,Ampenan,6.4,14,0,30,24,35.0,88.0,11.9,Berawan,18,42,6
-Kupang,Nusa Tenggara Timur,Maulafa,5.8,8,0,35,25,39.8,86.0,22.2,Cerah,18,24,10
-Balikpapan,Kalimantan Timur,Balikpapan Timur,5.7,17,0,30,25,33.3,85.0,18.6,Berawan,18,51,5
-Denpasar,Bali,Denpasar Selatan,5.4,2,0,31,26,36.0,86.0,25.4,Berawan,18,6,5
-Medan,Sumatera Utara,Medan Kota,5.4,14,0,31,24,36.7,91.0,5.5,Berawan,18,42,7
-Banda Aceh,Aceh,Baiturrahman,4.0,12,0,29,25,33.4,88.0,12.7,Berawan,18,36,4
-Manado,Sulawesi Utara,Bunaken,3.5,9,0,30,25,35.4,84.0,9.6,Cerah,18,27,5
-Jayapura,Papua,Jayapura Utara,1.5,3,0,28,24,32.5,89.0,12.8,Cerah Berawan,17,9,4
+Bandung,Jawa Barat,Sukasari,31.1,12,0,30,20,36.9,91.0,6.1,Berawan,19,36,10
+Bandar Lampung,Lampung,Kedaton,23.4,16,0,30,24,35.4,92.0,9.8,Berawan,19,48,6
+Pekanbaru,Riau,Sukajadi,19.1,14,0,30,24,35.1,91.0,7.1,Berawan,19,42,6
+Palembang,Sumatera Selatan,Ilir Barat Dua,17.8,15,0,31,24,36.6,89.0,11.1,Berawan,19,45,7
+Mataram,Nusa Tenggara Barat,Ampenan,15.6,8,0,32,25,37.5,90.0,18.5,Berawan,18,24,7
+Pontianak,Kalimantan Barat,Pontianak Selatan,13.4,13,0,33,24,39.8,93.0,8.3,Berawan,19,39,9
+Kupang,Nusa Tenggara Timur,Maulafa,11.4,9,0,30,25,35.6,87.0,8.0,Cerah,18,27,5
+Denpasar,Bali,Denpasar Selatan,11.2,8,0,31,25,36.9,87.0,17.8,Berawan,19,24,6
+Semarang,Jawa Tengah,Semarang Tengah,11.1,10,0,33,26,38.3,85.0,18.5,Berawan,19,30,7
+Jakarta Pusat,DKI Jakarta,Gambir,9.4,12,0,29,25,34.6,87.0,8.0,Berawan,19,36,4
+Padang,Sumatera Barat,Padang Selatan,8.6,19,0,27,25,32.5,85.0,8.0,Berawan,19,57,2
+Surabaya,Jawa Timur,Karang Pilang,7.8,12,0,32,25,38.0,90.0,6.0,Berawan,19,36,7
+Makassar,Sulawesi Selatan,Mariso,6.9,12,0,29,26,33.4,86.0,12.1,Berawan,18,36,3
+Medan,Sumatera Utara,Medan Kota,6.9,11,0,30,23,36.1,90.0,7.3,Berawan,19,33,7
+Ambon,Maluku,Nusaniwe,6.4,5,0,33,24,43.0,90.0,9.5,Berawan,18,15,9
+Banda Aceh,Aceh,Baiturrahman,6.1,12,0,29,24,33.5,89.0,8.7,Berawan,19,36,5
+Balikpapan,Kalimantan Timur,Balikpapan Timur,5.2,14,0,29,25,33.2,86.0,18.3,Berawan,18,42,4
+Manado,Sulawesi Utara,Bunaken,5.1,10,0,30,25,34.9,85.0,8.8,Cerah,19,30,5
+Jayapura,Papua,Jayapura Utara,3.2,15,0,28,24,33.3,89.0,12.6,Cerah Berawan,18,45,4

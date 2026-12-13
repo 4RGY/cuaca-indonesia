@@ -1,26 +1,26 @@
 {
-  "dibuat_utc": "2026-12-12 11:14 UTC",
-  "periode_mulai": "12 Des 2026",
-  "periode_selesai": "14 Des 2026",
-  "horizon_jam": 54,
+  "dibuat_utc": "2026-12-13 09:10 UTC",
+  "periode_mulai": "13 Des 2026",
+  "periode_selesai": "15 Des 2026",
+  "horizon_jam": 57,
   "jumlah_kota": 19,
-  "jumlah_slot": 340,
+  "jumlah_slot": 355,
   "terbasah": [
     "Bandung",
-    26.3
+    31.1
   ],
   "terkering": [
     "Jayapura",
-    1.5
+    3.2
   ],
   "terpanas": [
-    "Surabaya",
-    35.0
+    "Pontianak",
+    33.0
   ],
   "terdingin": [
     "Bandung",
-    19.0
+    20.0
   ],
   "kota_tanpa_hujan": 0,
-  "peringatan": 2
+  "peringatan": 0
 }
