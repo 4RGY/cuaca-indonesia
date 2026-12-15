@@ -1,17 +1,17 @@
 {
-  "dibuat_utc": "2026-12-14 09:33 UTC",
-  "periode_mulai": "14 Des 2026",
-  "periode_selesai": "16 Des 2026",
-  "horizon_jam": 57,
+  "dibuat_utc": "2026-12-15 15:29 UTC",
+  "periode_mulai": "15 Des 2026",
+  "periode_selesai": "18 Des 2026",
+  "horizon_jam": 51,
   "jumlah_kota": 19,
-  "jumlah_slot": 355,
+  "jumlah_slot": 333,
   "terbasah": [
     "Bandung",
-    27.4
+    36.3
   ],
   "terkering": [
-    "Balikpapan",
-    1.7
+    "Manado",
+    0.7
   ],
   "terpanas": [
     "Denpasar",
@@ -19,7 +19,7 @@
   ],
   "terdingin": [
     "Bandung",
-    20.0
+    21.0
   ],
   "kota_tanpa_hujan": 0,
   "peringatan": 0
