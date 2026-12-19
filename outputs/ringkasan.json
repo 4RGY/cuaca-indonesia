@@ -1,10 +1,10 @@
 {
-  "dibuat_utc": "2026-12-19 00:39 UTC",
-  "periode_mulai": "19 Des 2026",
-  "periode_selesai": "21 Des 2026",
+  "dibuat_utc": "2026-12-19 23:55 UTC",
+  "periode_mulai": "20 Des 2026",
+  "periode_selesai": "22 Des 2026",
   "horizon_jam": 66,
   "jumlah_kota": 19,
-  "jumlah_slot": 410,
+  "jumlah_slot": 416,
   "terbasah": [
     "Ambon",
     0.0
@@ -14,12 +14,12 @@
     0.0
   ],
   "terpanas": [
-    "Semarang",
+    "Denpasar",
     34.0
   ],
   "terdingin": [
     "Bandung",
-    21.0
+    20.0
   ],
   "kota_tanpa_hujan": 19,
   "peringatan": 1
