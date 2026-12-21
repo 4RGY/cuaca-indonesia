@@ -1,417 +1,411 @@
 kota,provinsi,kecamatan,desa,adm4,waktu_lokal,suhu_c,kelembapan,curah_hujan_mm,tutupan_awan,angin_kmh,arah_angin,kondisi,suhu_terasa_c,kategori_hujan,tanggal
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-20 09:00:00,29,78,0.0,46,5.8,NW,Cerah,34.1,kering,2026-12-20
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-20 12:00:00,31,66,0.0,78,3.5,S,Cerah Berawan,36.1,kering,2026-12-20
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-20 15:00:00,31,64,0.0,88,1.8,NE,Cerah Berawan,36.1,kering,2026-12-20
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-20 18:00:00,28,84,0.0,61,3.7,N,Cerah Berawan,33.7,kering,2026-12-20
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-20 21:00:00,26,92,0.0,68,1.9,NW,Cerah Berawan,31.8,kering,2026-12-20
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 00:00:00,26,92,0.0,34,4.5,NW,Cerah,31.3,kering,2026-12-21
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 03:00:00,25,95,0.0,73,6.7,NW,Cerah Berawan,29.6,kering,2026-12-21
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 06:00:00,25,95,0.0,83,5.0,NW,Cerah Berawan,29.9,kering,2026-12-21
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 09:00:00,29,77,0.0,73,13.1,NW,Cerah Berawan,32.6,kering,2026-12-21
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 12:00:00,32,63,0.0,96,12.5,NW,Berawan,35.4,kering,2026-12-21
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 15:00:00,30,75,0.0,64,4.7,N,Cerah Berawan,35.6,kering,2026-12-21
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 18:00:00,28,85,0.0,94,5.7,E,Berawan,33.5,kering,2026-12-21
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 21:00:00,26,94,0.0,95,3.3,W,Berawan,31.8,kering,2026-12-21
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 00:00:00,26,91,0.0,100,5.5,W,Berawan,31.0,kering,2026-12-22
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 03:00:00,26,90,0.0,96,12.9,NW,Berawan,29.4,kering,2026-12-22
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 06:00:00,26,90,0.0,82,12.7,NW,Cerah Berawan,29.5,kering,2026-12-22
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 09:00:00,29,74,0.0,100,18.1,NW,Berawan,31.2,kering,2026-12-22
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 12:00:00,31,62,0.0,100,18.1,NW,Berawan,32.6,kering,2026-12-22
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 15:00:00,31,67,0.0,98,8.4,NE,Berawan,35.3,kering,2026-12-22
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 18:00:00,28,89,0.0,51,8.4,NE,Cerah,33.4,kering,2026-12-22
-Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 21:00:00,27,94,0.0,92,3.2,N,Berawan,33.4,kering,2026-12-22
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-20 08:00:00,27,90,0.0,22,8.1,N,Cerah,32.0,kering,2026-12-20
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-20 11:00:00,30,71,0.0,84,12.3,N,Cerah Berawan,33.5,kering,2026-12-20
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-20 14:00:00,30,74,0.0,38,14.6,NE,Cerah,33.5,kering,2026-12-20
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-20 17:00:00,29,80,0.0,82,11.7,NE,Cerah Berawan,33.3,kering,2026-12-20
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-20 20:00:00,29,85,0.0,97,12.6,NE,Berawan,33.7,kering,2026-12-20
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-20 23:00:00,26,94,0.0,50,10.6,NW,Hujan Ringan,30.3,kering,2026-12-20
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 02:00:00,26,94,0.0,83,9.1,NW,Cerah Berawan,30.6,kering,2026-12-21
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 05:00:00,25,93,0.0,92,9.7,NW,Berawan,28.8,kering,2026-12-21
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 08:00:00,27,88,0.0,84,10.5,NW,Cerah Berawan,31.3,kering,2026-12-21
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 11:00:00,30,76,0.0,80,13.3,NW,Cerah Berawan,34.0,kering,2026-12-21
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 14:00:00,31,67,0.0,57,9.0,N,Cerah,35.1,kering,2026-12-21
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 17:00:00,28,82,0.0,37,5.2,E,Cerah,33.2,kering,2026-12-21
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 20:00:00,27,90,0.0,37,7.1,NW,Cerah,32.2,kering,2026-12-21
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 23:00:00,26,94,0.0,100,6.4,NW,Berawan,31.2,kering,2026-12-21
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 02:00:00,26,96,0.0,99,6.0,NW,Berawan,31.4,kering,2026-12-22
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 05:00:00,25,94,0.0,98,10.0,NW,Berawan,28.9,kering,2026-12-22
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 08:00:00,26,88,0.0,100,10.3,NW,Berawan,29.7,kering,2026-12-22
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 11:00:00,30,74,0.0,96,10.3,NW,Berawan,34.3,kering,2026-12-22
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 14:00:00,30,71,0.0,98,14.4,NE,Berawan,33.1,kering,2026-12-22
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 17:00:00,29,80,0.0,100,14.4,NE,Berawan,32.7,kering,2026-12-22
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 20:00:00,28,84,0.0,86,8.3,NE,Cerah Berawan,32.8,kering,2026-12-22
-Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 23:00:00,28,90,0.0,100,8.3,NE,Berawan,33.6,kering,2026-12-22
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-20 07:00:00,24,91,0.0,99,3.2,SE,Berawan,28.3,kering,2026-12-20
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-20 10:00:00,28,74,0.0,99,2.4,N,Berawan,32.7,kering,2026-12-20
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-20 13:00:00,28,74,0.0,79,5.4,NW,Cerah Berawan,32.2,kering,2026-12-20
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-20 16:00:00,27,82,0.0,100,3.5,SW,Berawan,31.9,kering,2026-12-20
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-20 19:00:00,26,91,0.0,99,2.7,S,Berawan,31.5,kering,2026-12-20
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-20 22:00:00,26,94,0.0,99,4.1,S,Berawan,31.6,kering,2026-12-20
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 01:00:00,25,95,0.0,94,3.3,SE,Berawan,30.3,kering,2026-12-21
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 04:00:00,24,96,0.0,90,3.7,E,Udara Kabur,28.7,kering,2026-12-21
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 07:00:00,24,93,0.0,97,7.9,E,Berawan,27.6,kering,2026-12-21
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 10:00:00,28,80,0.0,97,11.5,NE,Berawan,31.7,kering,2026-12-21
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 13:00:00,29,74,0.0,70,12.1,NE,Cerah Berawan,32.4,kering,2026-12-21
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 16:00:00,28,82,0.0,98,13.9,N,Berawan,31.5,kering,2026-12-21
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 19:00:00,27,85,0.0,98,11.3,NE,Berawan,30.8,kering,2026-12-21
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 22:00:00,26,88,0.0,100,6.9,E,Berawan,30.4,kering,2026-12-21
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 01:00:00,25,91,0.0,77,5.6,E,Cerah Berawan,29.4,kering,2026-12-22
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 04:00:00,24,92,0.0,90,9.0,E,Udara Kabur,27.3,kering,2026-12-22
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 07:00:00,24,91,0.0,77,8.5,E,Cerah Berawan,27.3,kering,2026-12-22
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 10:00:00,28,75,0.0,97,8.5,E,Berawan,31.7,kering,2026-12-22
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 13:00:00,29,75,0.0,89,14.2,NE,Cerah Berawan,32.1,kering,2026-12-22
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 16:00:00,29,77,0.0,97,14.2,NE,Berawan,32.4,kering,2026-12-22
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 19:00:00,28,82,0.0,99,5.5,NE,Berawan,33.1,kering,2026-12-22
-Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 22:00:00,26,89,0.0,94,5.5,NE,Berawan,30.8,kering,2026-12-22
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-20 07:00:00,25,94,0.0,100,3.3,NW,Berawan,30.2,kering,2026-12-20
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-20 10:00:00,28,83,0.0,100,0.5,NW,Berawan,34.2,kering,2026-12-20
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-20 13:00:00,27,88,0.0,97,5.7,S,Hujan Ringan,32.2,kering,2026-12-20
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-20 16:00:00,27,92,0.0,94,1.2,SE,Hujan Ringan,33.6,kering,2026-12-20
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-20 19:00:00,26,96,0.0,100,2.3,W,Hujan Ringan,32.2,kering,2026-12-20
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-20 22:00:00,25,97,0.0,100,6.3,N,Udara Kabur,29.9,kering,2026-12-20
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 01:00:00,24,98,0.0,100,6.9,NW,Udara Kabur,28.3,kering,2026-12-21
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 04:00:00,24,98,0.0,98,5.3,NW,Udara Kabur,28.6,kering,2026-12-21
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 07:00:00,25,96,0.0,99,1.7,S,Berawan,30.7,kering,2026-12-21
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 10:00:00,28,79,0.0,100,1.8,SW,Berawan,33.5,kering,2026-12-21
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 13:00:00,27,90,0.0,100,1.5,SE,Hujan Ringan,33.3,kering,2026-12-21
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 16:00:00,27,91,0.0,100,2.7,SE,Hujan Ringan,33.1,kering,2026-12-21
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 19:00:00,25,96,0.0,100,1.7,NW,Hujan Ringan,30.7,kering,2026-12-21
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 22:00:00,24,97,0.0,100,2.7,NW,Udara Kabur,29.0,kering,2026-12-21
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 01:00:00,24,97,0.0,100,6.0,NW,Berawan,28.4,kering,2026-12-22
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 04:00:00,24,96,0.0,100,1.6,S,Udara Kabur,29.1,kering,2026-12-22
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 07:00:00,25,96,0.0,100,3.1,N,Berawan,30.4,kering,2026-12-22
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 10:00:00,27,91,0.0,99,3.1,N,Hujan Ringan,33.1,kering,2026-12-22
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 13:00:00,27,89,0.0,100,8.0,S,Hujan Ringan,31.9,kering,2026-12-22
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 16:00:00,26,91,0.0,100,8.0,S,Hujan Ringan,30.5,kering,2026-12-22
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 19:00:00,25,94,0.0,100,4.5,SE,Hujan Ringan,29.9,kering,2026-12-22
-Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 22:00:00,24,96,0.0,100,4.5,SE,Berawan,28.6,kering,2026-12-22
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-20 07:00:00,22,91,0.0,97,3.4,NE,Berawan,25.3,kering,2026-12-20
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-20 10:00:00,26,72,0.0,98,5.7,S,Berawan,28.9,kering,2026-12-20
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-20 13:00:00,25,81,0.0,99,6.5,SW,Berawan,28.2,kering,2026-12-20
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-20 16:00:00,23,90,0.0,99,5.0,SW,Hujan Ringan,26.3,kering,2026-12-20
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-20 19:00:00,22,94,0.0,100,0.5,N,Berawan,26.1,kering,2026-12-20
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-20 22:00:00,22,96,0.0,99,0.7,SW,Berawan,26.2,kering,2026-12-20
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 01:00:00,21,95,0.0,97,3.5,E,Berawan,24.1,kering,2026-12-21
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 04:00:00,21,94,0.0,98,1.5,N,Berawan,24.4,kering,2026-12-21
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 07:00:00,22,93,0.0,98,4.8,NE,Berawan,25.2,kering,2026-12-21
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 10:00:00,26,73,0.0,100,4.7,SW,Berawan,29.2,kering,2026-12-21
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 13:00:00,23,90,0.0,99,3.8,S,Hujan Petir,26.6,kering,2026-12-21
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 16:00:00,22,96,0.0,100,0.9,W,Hujan Ringan,26.2,kering,2026-12-21
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 19:00:00,22,97,0.0,100,0.8,N,Berawan,26.3,kering,2026-12-21
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 22:00:00,21,97,0.0,99,1.8,N,Berawan,24.6,kering,2026-12-21
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 01:00:00,20,96,0.0,100,2.9,NW,Berawan,22.8,kering,2026-12-22
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 04:00:00,20,96,0.0,100,3.0,N,Berawan,22.8,kering,2026-12-22
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 07:00:00,21,90,0.0,99,0.9,E,Berawan,24.2,kering,2026-12-22
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 10:00:00,25,69,0.0,100,0.9,E,Berawan,28.0,kering,2026-12-22
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 13:00:00,26,64,0.0,100,6.8,SW,Berawan,27.8,kering,2026-12-22
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 16:00:00,22,93,0.0,100,6.8,SW,Berawan,24.8,kering,2026-12-22
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 19:00:00,22,92,0.0,98,2.2,N,Berawan,25.6,kering,2026-12-22
-Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 22:00:00,21,89,0.0,95,2.2,N,Berawan,23.9,kering,2026-12-22
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-20 08:00:00,28,88,0.0,84,5.4,NW,Cerah Berawan,33.9,kering,2026-12-20
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-20 11:00:00,32,76,0.0,89,10.5,SW,Cerah Berawan,37.8,kering,2026-12-20
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-20 14:00:00,34,78,0.0,89,23.5,SW,Cerah Berawan,39.1,kering,2026-12-20
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-20 17:00:00,29,80,0.0,89,12.1,SW,Cerah Berawan,33.2,kering,2026-12-20
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-20 20:00:00,28,94,0.0,89,12.2,NW,Cerah Berawan,33.3,kering,2026-12-20
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-20 23:00:00,27,92,0.0,89,7.5,W,Cerah Berawan,32.3,kering,2026-12-20
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 02:00:00,26,94,0.0,89,7.9,W,Cerah Berawan,30.9,kering,2026-12-21
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 05:00:00,25,94,0.0,89,5.4,W,Hujan Ringan,29.7,kering,2026-12-21
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 08:00:00,28,89,0.0,89,10.2,W,Hujan Ringan,33.1,kering,2026-12-21
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 11:00:00,31,79,0.0,89,14.6,W,Cerah Berawan,35.8,kering,2026-12-21
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 14:00:00,33,78,0.0,89,24.3,SW,Cerah Berawan,37.2,kering,2026-12-21
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 17:00:00,30,80,0.0,89,12.0,SW,Cerah Berawan,34.8,kering,2026-12-21
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 20:00:00,27,92,0.0,99,8.4,NW,Hujan Ringan,32.2,kering,2026-12-21
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 23:00:00,28,89,0.0,72,11.7,W,Cerah Berawan,32.8,kering,2026-12-21
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 02:00:00,27,91,0.0,74,14.1,W,Cerah Berawan,30.9,kering,2026-12-22
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 05:00:00,26,91,0.0,74,14.8,W,Cerah Berawan,29.2,kering,2026-12-22
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 08:00:00,27,89,0.0,85,13.0,SW,Cerah Berawan,30.9,kering,2026-12-22
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 11:00:00,30,82,0.0,91,13.0,SW,Berawan,34.9,kering,2026-12-22
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 14:00:00,32,79,0.0,89,19.5,W,Cerah Berawan,36.6,kering,2026-12-22
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 17:00:00,30,84,0.0,89,19.5,W,Cerah Berawan,33.9,kering,2026-12-22
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 20:00:00,27,92,0.0,89,11.1,W,Cerah Berawan,31.6,kering,2026-12-22
-Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 23:00:00,27,93,0.0,89,11.1,W,Cerah Berawan,31.7,kering,2026-12-22
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-20 07:00:00,27,91,0.0,97,6.4,W,Berawan,32.4,kering,2026-12-20
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-20 10:00:00,30,75,0.0,99,5.3,W,Berawan,35.4,kering,2026-12-20
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-20 13:00:00,31,71,0.0,89,6.7,W,Cerah Berawan,36.2,kering,2026-12-20
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-20 16:00:00,28,82,0.0,99,6.3,W,Hujan Ringan,33.0,kering,2026-12-20
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-20 19:00:00,28,88,0.0,100,3.5,W,Berawan,34.3,kering,2026-12-20
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-20 22:00:00,26,91,0.0,100,10.2,W,Berawan,30.1,kering,2026-12-20
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 01:00:00,26,95,0.0,100,4.2,SW,Hujan Ringan,31.7,kering,2026-12-21
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 04:00:00,26,94,0.0,100,9.4,SW,Berawan,30.6,kering,2026-12-21
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 07:00:00,25,92,0.0,100,8.4,W,Berawan,29.0,kering,2026-12-21
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 10:00:00,28,77,0.0,99,11.0,SW,Berawan,31.4,kering,2026-12-21
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 13:00:00,30,74,0.0,100,11.5,SW,Hujan Ringan,34.1,kering,2026-12-21
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 16:00:00,27,85,0.0,100,10.6,SW,Hujan Petir,30.9,kering,2026-12-21
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 19:00:00,26,90,0.0,100,11.1,SW,Berawan,29.8,kering,2026-12-21
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 22:00:00,26,91,0.0,100,9.8,W,Berawan,30.2,kering,2026-12-21
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 01:00:00,25,91,0.0,100,10.1,SW,Berawan,28.5,kering,2026-12-22
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 04:00:00,25,92,0.0,100,9.2,W,Berawan,28.8,kering,2026-12-22
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 07:00:00,25,88,0.0,97,7.7,W,Berawan,28.7,kering,2026-12-22
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 10:00:00,28,81,0.0,100,7.7,W,Berawan,32.6,kering,2026-12-22
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 13:00:00,30,76,0.0,90,12.2,SW,Berawan,34.2,kering,2026-12-22
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 16:00:00,27,87,0.0,98,12.2,SW,Hujan Ringan,30.8,kering,2026-12-22
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 19:00:00,27,84,0.0,96,11.0,SW,Hujan Ringan,30.7,kering,2026-12-22
-Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 22:00:00,26,86,0.0,99,11.0,SW,Berawan,29.4,kering,2026-12-22
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-20 09:00:00,27,81,0.0,89,4.3,NE,Cerah Berawan,31.7,kering,2026-12-20
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-20 12:00:00,26,83,0.0,84,8.9,NW,Cerah Berawan,29.4,kering,2026-12-20
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-20 15:00:00,27,78,0.0,47,13.4,NW,Cerah,29.5,kering,2026-12-20
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-20 18:00:00,25,90,0.0,89,6.9,NW,Cerah Berawan,29.0,kering,2026-12-20
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-20 21:00:00,25,91,0.0,89,4.4,NW,Cerah Berawan,29.6,kering,2026-12-20
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 00:00:00,24,92,0.0,89,4.4,N,Cerah Berawan,28.2,kering,2026-12-21
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 03:00:00,24,94,0.0,89,1.3,NW,Cerah Berawan,29.0,kering,2026-12-21
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 06:00:00,24,94,0.0,89,1.1,W,Cerah Berawan,29.0,kering,2026-12-21
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 09:00:00,26,85,0.0,89,3.6,E,Cerah Berawan,30.7,kering,2026-12-21
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 12:00:00,27,83,0.0,89,7.4,NW,Cerah Berawan,31.3,kering,2026-12-21
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 15:00:00,27,79,0.0,89,8.4,NW,Cerah Berawan,30.6,kering,2026-12-21
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 18:00:00,25,90,0.0,62,7.2,NW,Cerah Berawan,29.0,kering,2026-12-21
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 21:00:00,25,91,0.0,83,3.1,NW,Cerah Berawan,29.9,kering,2026-12-21
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 00:00:00,25,93,0.0,89,3.1,S,Cerah Berawan,30.1,kering,2026-12-22
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 03:00:00,24,94,0.0,43,2.5,S,Cerah,28.7,kering,2026-12-22
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 06:00:00,24,94,0.0,28,6.5,S,Cerah,28.0,kering,2026-12-22
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 09:00:00,28,76,0.0,24,5.8,SE,Cerah,32.3,kering,2026-12-22
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 12:00:00,29,75,0.0,44,5.8,SE,Cerah,33.8,kering,2026-12-22
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 15:00:00,28,78,0.0,33,11.4,NW,Cerah,31.5,kering,2026-12-22
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 18:00:00,25,91,0.0,36,11.4,NW,Cerah,28.3,kering,2026-12-22
-Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 21:00:00,25,93,0.0,64,2.8,N,Cerah Berawan,30.1,kering,2026-12-22
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-20 08:00:00,28,88,0.0,60,13.2,NW,Cerah Berawan,32.4,kering,2026-12-20
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-20 11:00:00,31,85,0.0,92,16.3,NW,Berawan,36.4,kering,2026-12-20
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-20 14:00:00,33,83,0.0,90,11.2,NW,Petir,40.6,kering,2026-12-20
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-20 17:00:00,31,90,0.0,91,12.0,W,Berawan,38.0,kering,2026-12-20
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-20 20:00:00,28,90,0.0,97,10.0,NW,Berawan,33.2,kering,2026-12-20
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-20 23:00:00,27,91,0.0,99,9.3,NW,Berawan,31.9,kering,2026-12-20
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 02:00:00,25,94,0.0,96,8.7,NW,Berawan,29.1,kering,2026-12-21
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 05:00:00,25,93,0.0,100,10.3,W,Berawan,28.7,kering,2026-12-21
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 08:00:00,28,91,0.0,89,12.3,NW,Cerah Berawan,32.9,kering,2026-12-21
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 11:00:00,31,86,0.0,79,15.5,NW,Cerah Berawan,36.7,kering,2026-12-21
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 14:00:00,33,83,0.0,97,15.6,NW,Berawan,39.7,kering,2026-12-21
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 17:00:00,30,91,0.0,99,15.7,NW,Hujan Ringan,35.6,kering,2026-12-21
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 20:00:00,28,94,0.0,100,13.6,NW,Berawan,33.0,kering,2026-12-21
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 23:00:00,27,94,0.0,100,10.8,NW,Berawan,31.9,kering,2026-12-21
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 02:00:00,25,94,0.0,100,13.7,NW,Berawan,28.1,kering,2026-12-22
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 05:00:00,25,94,0.0,94,16.1,NW,Berawan,27.7,kering,2026-12-22
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 08:00:00,26,93,0.0,99,14.2,NW,Hujan Ringan,29.5,kering,2026-12-22
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 11:00:00,27,88,0.0,100,14.2,NW,Hujan Ringan,30.6,kering,2026-12-22
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 14:00:00,26,92,0.0,100,14.6,NW,Hujan Ringan,29.3,kering,2026-12-22
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 17:00:00,26,93,0.0,100,14.6,NW,Udara Kabur,29.4,kering,2026-12-22
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 20:00:00,25,93,0.0,100,15.9,NW,Berawan,27.6,kering,2026-12-22
-Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 23:00:00,25,93,0.0,100,15.9,NW,Berawan,27.6,kering,2026-12-22
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-20 08:00:00,27,89,0.0,96,12.1,N,Berawan,31.1,kering,2026-12-20
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-20 11:00:00,28,83,0.0,96,18.5,NW,Hujan Ringan,30.7,kering,2026-12-20
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-20 14:00:00,29,79,0.0,96,14.2,NW,Hujan Ringan,32.6,kering,2026-12-20
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-20 17:00:00,28,80,0.0,96,13.3,NW,Berawan,31.4,kering,2026-12-20
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-20 20:00:00,28,86,0.0,96,8.5,N,Berawan,33.0,kering,2026-12-20
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-20 23:00:00,27,91,0.0,96,9.6,NE,Hujan Ringan,31.8,kering,2026-12-20
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 02:00:00,25,93,0.0,96,11.6,NE,Berawan,28.4,kering,2026-12-21
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 05:00:00,25,93,0.0,96,11.5,NE,Berawan,28.5,kering,2026-12-21
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 08:00:00,26,85,0.0,96,8.4,NW,Berawan,29.8,kering,2026-12-21
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 11:00:00,28,83,0.0,96,17.1,NW,Hujan Ringan,31.0,kering,2026-12-21
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 14:00:00,28,83,0.0,96,14.4,NW,Hujan Ringan,31.5,kering,2026-12-21
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 17:00:00,28,84,0.0,96,8.4,NW,Berawan,32.8,kering,2026-12-21
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 20:00:00,27,88,0.0,96,10.2,N,Hujan Ringan,31.3,kering,2026-12-21
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 23:00:00,27,85,0.0,96,11.4,W,Hujan Ringan,30.8,kering,2026-12-21
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 02:00:00,27,87,0.0,96,16.7,NW,Hujan Ringan,30.0,kering,2026-12-22
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 05:00:00,28,86,0.0,96,16.0,NW,Hujan Ringan,31.6,kering,2026-12-22
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 08:00:00,28,84,0.0,96,12.3,NW,Berawan,32.1,kering,2026-12-22
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 11:00:00,28,83,0.0,96,12.3,NW,Berawan,31.9,kering,2026-12-22
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 14:00:00,29,79,0.0,96,12.8,NW,Berawan,32.9,kering,2026-12-22
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 17:00:00,28,83,0.0,96,12.8,NW,Hujan Ringan,31.8,kering,2026-12-22
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 20:00:00,27,86,0.0,96,8.6,NW,Hujan Ringan,31.4,kering,2026-12-22
-Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 23:00:00,27,86,0.0,96,8.6,NW,Hujan Ringan,31.4,kering,2026-12-22
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-20 08:00:00,28,78,0.0,21,1.4,W,Cerah,33.4,kering,2026-12-20
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-20 11:00:00,29,77,0.0,34,8.7,NW,Cerah,33.5,kering,2026-12-20
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-20 14:00:00,28,79,0.0,38,8.7,NW,Cerah,32.1,kering,2026-12-20
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-20 17:00:00,28,80,0.0,99,3.7,NE,Berawan,33.2,kering,2026-12-20
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-20 20:00:00,26,89,0.0,92,3.8,SE,Berawan,31.1,kering,2026-12-20
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-20 23:00:00,26,92,0.0,72,2.5,SE,Cerah Berawan,31.7,kering,2026-12-20
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 02:00:00,25,92,0.0,93,3.6,SE,Berawan,29.9,kering,2026-12-21
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 05:00:00,25,91,0.0,99,4.2,SE,Berawan,29.7,kering,2026-12-21
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 08:00:00,27,83,0.0,100,3.2,N,Berawan,32.1,kering,2026-12-21
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 11:00:00,29,76,0.0,99,9.7,N,Berawan,33.1,kering,2026-12-21
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 14:00:00,28,77,0.0,95,9.8,N,Berawan,31.7,kering,2026-12-21
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 17:00:00,28,81,0.0,99,7.0,N,Berawan,32.7,kering,2026-12-21
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 20:00:00,26,87,0.0,100,5.0,E,Berawan,30.6,kering,2026-12-21
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 23:00:00,26,89,0.0,63,4.4,SE,Cerah Berawan,31.0,kering,2026-12-21
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 02:00:00,25,89,0.0,37,4.7,SE,Cerah,29.4,kering,2026-12-22
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 05:00:00,25,91,0.0,66,6.2,E,Cerah Berawan,29.3,kering,2026-12-22
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 08:00:00,28,80,0.0,100,5.4,NE,Berawan,32.9,kering,2026-12-22
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 11:00:00,29,72,0.0,99,5.4,NE,Berawan,33.4,kering,2026-12-22
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 14:00:00,30,71,0.0,88,12.0,NE,Cerah Berawan,33.6,kering,2026-12-22
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 17:00:00,29,75,0.0,20,12.0,NE,Cerah,32.5,kering,2026-12-22
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 20:00:00,27,83,0.0,87,5.7,SE,Cerah Berawan,31.6,kering,2026-12-22
-Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 23:00:00,26,87,0.0,28,5.7,SE,Cerah,30.5,kering,2026-12-22
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-20 08:00:00,27,88,0.0,66,3.2,NW,Cerah Berawan,32.7,kering,2026-12-20
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-20 11:00:00,30,75,0.0,77,10.4,SW,Cerah Berawan,34.4,kering,2026-12-20
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-20 14:00:00,32,78,0.0,93,18.5,W,Hujan Ringan,36.6,kering,2026-12-20
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-20 17:00:00,30,88,0.0,100,18.5,W,Berawan,34.7,kering,2026-12-20
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-20 20:00:00,26,95,0.0,100,0.9,S,Berawan,32.3,kering,2026-12-20
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-20 23:00:00,25,95,0.0,99,3.7,E,Berawan,30.2,kering,2026-12-20
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 02:00:00,25,95,0.0,100,3.5,NE,Berawan,30.2,kering,2026-12-21
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 05:00:00,25,95,0.0,100,4.8,E,Hujan Ringan,30.0,kering,2026-12-21
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 08:00:00,26,88,0.0,99,3.8,W,Berawan,31.0,kering,2026-12-21
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 11:00:00,29,78,0.0,98,11.1,W,Berawan,33.1,kering,2026-12-21
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 14:00:00,33,79,0.0,99,18.5,W,Berawan,38.5,kering,2026-12-21
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 17:00:00,27,86,0.0,91,18.5,W,Hujan Ringan,29.5,kering,2026-12-21
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 20:00:00,26,90,0.0,100,7.7,W,Berawan,30.5,kering,2026-12-21
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 23:00:00,26,91,0.0,96,4.0,W,Berawan,31.3,kering,2026-12-21
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 02:00:00,26,92,0.0,99,5.0,W,Berawan,31.2,kering,2026-12-22
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 05:00:00,25,93,0.0,86,4.5,NW,Cerah Berawan,29.8,kering,2026-12-22
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 08:00:00,27,90,0.0,100,9.1,SW,Berawan,31.8,kering,2026-12-22
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 11:00:00,27,88,0.0,100,9.1,SW,Hujan Ringan,31.6,kering,2026-12-22
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 14:00:00,27,84,0.0,100,22.2,SW,Hujan Ringan,28.5,kering,2026-12-22
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 17:00:00,27,85,0.0,100,22.2,SW,Hujan Ringan,28.7,kering,2026-12-22
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 20:00:00,26,93,0.0,100,3.8,NE,Hujan Ringan,31.5,kering,2026-12-22
-Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 23:00:00,26,93,0.0,100,3.8,NE,Berawan,31.5,kering,2026-12-22
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-20 07:00:00,24,96,0.0,99,5.2,S,Berawan,28.4,kering,2026-12-20
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-20 10:00:00,27,84,0.0,100,1.6,SW,Berawan,32.5,kering,2026-12-20
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-20 13:00:00,28,79,0.0,99,2.9,NW,Berawan,33.3,kering,2026-12-20
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-20 16:00:00,27,90,0.0,99,3.6,W,Hujan Ringan,32.9,kering,2026-12-20
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-20 19:00:00,26,94,0.0,100,4.0,W,Berawan,31.6,kering,2026-12-20
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-20 22:00:00,26,97,0.0,97,4.5,W,Berawan,31.9,kering,2026-12-20
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 01:00:00,25,95,0.0,98,7.2,NE,Berawan,29.5,kering,2026-12-21
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 04:00:00,24,97,0.0,98,5.0,W,Berawan,28.6,kering,2026-12-21
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 07:00:00,24,98,0.0,99,1.2,S,Hujan Ringan,29.4,kering,2026-12-21
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 10:00:00,26,87,0.0,99,5.3,W,Berawan,30.6,kering,2026-12-21
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 13:00:00,28,79,0.0,73,7.8,W,Cerah Berawan,32.3,kering,2026-12-21
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 16:00:00,30,74,0.0,31,7.8,W,Cerah,34.8,kering,2026-12-21
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 19:00:00,27,88,0.0,37,5.9,N,Cerah,32.2,kering,2026-12-21
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 22:00:00,26,94,0.0,56,3.1,SW,Cerah,31.8,kering,2026-12-21
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 01:00:00,24,94,0.0,82,6.5,SW,Cerah Berawan,28.0,kering,2026-12-22
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 04:00:00,24,97,0.0,40,7.9,W,Cerah,28.0,kering,2026-12-22
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 07:00:00,24,95,0.0,14,9.7,W,Cerah,27.4,kering,2026-12-22
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 10:00:00,28,78,0.0,70,9.7,W,Cerah Berawan,31.8,kering,2026-12-22
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 13:00:00,30,74,0.0,74,6.9,W,Cerah Berawan,35.0,kering,2026-12-22
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 16:00:00,30,75,0.0,77,6.9,W,Cerah Berawan,35.1,kering,2026-12-22
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 19:00:00,28,88,0.0,52,2.6,NW,Cerah,34.4,kering,2026-12-22
-Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 22:00:00,24,97,0.0,83,2.6,NW,Hujan Ringan,29.0,kering,2026-12-22
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-20 07:00:00,26,90,0.0,99,3.1,N,Udara Kabur,31.4,kering,2026-12-20
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-20 10:00:00,26,90,0.0,99,5.9,NW,Berawan,30.8,kering,2026-12-20
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-20 13:00:00,26,90,0.0,93,3.3,NW,Udara Kabur,31.3,kering,2026-12-20
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-20 16:00:00,27,85,0.0,99,4.3,NW,Berawan,32.1,kering,2026-12-20
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-20 19:00:00,27,87,0.0,100,3.6,N,Berawan,32.5,kering,2026-12-20
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-20 22:00:00,26,87,0.0,99,5.1,NE,Berawan,30.6,kering,2026-12-20
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 01:00:00,26,85,0.0,99,4.9,NE,Berawan,30.4,kering,2026-12-21
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 04:00:00,26,84,0.0,100,2.7,N,Berawan,30.8,kering,2026-12-21
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 07:00:00,26,84,0.0,40,1.9,N,Cerah,30.9,kering,2026-12-21
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 10:00:00,28,78,0.0,26,6.4,W,Cerah,32.5,kering,2026-12-21
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 13:00:00,26,91,0.0,93,4.0,NE,Hujan Ringan,31.3,kering,2026-12-21
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 16:00:00,26,90,0.0,100,5.9,NE,Hujan Ringan,30.8,kering,2026-12-21
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 19:00:00,26,89,0.0,100,5.2,N,Hujan Ringan,30.8,kering,2026-12-21
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 22:00:00,26,88,0.0,100,3.7,NE,Berawan,31.0,kering,2026-12-21
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 01:00:00,25,90,0.0,100,7.9,NE,Hujan Ringan,28.8,kering,2026-12-22
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 04:00:00,25,88,0.0,88,1.9,NE,Cerah Berawan,29.8,kering,2026-12-22
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 07:00:00,25,87,0.0,97,5.7,NE,Berawan,29.0,kering,2026-12-22
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 10:00:00,27,82,0.0,98,5.7,NE,Berawan,31.5,kering,2026-12-22
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 13:00:00,28,81,0.0,99,5.8,W,Berawan,32.9,kering,2026-12-22
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 16:00:00,27,82,0.0,98,5.8,W,Berawan,31.5,kering,2026-12-22
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 19:00:00,26,87,0.0,100,4.3,NW,Berawan,30.8,kering,2026-12-22
-Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 22:00:00,26,86,0.0,93,4.3,NW,Berawan,30.7,kering,2026-12-22
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-20 07:00:00,25,95,0.0,100,8.8,W,Berawan,29.2,kering,2026-12-20
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-20 10:00:00,28,81,0.0,100,9.4,W,Berawan,32.2,kering,2026-12-20
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-20 13:00:00,30,74,0.0,100,8.1,W,Berawan,34.8,kering,2026-12-20
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-20 16:00:00,30,77,0.0,99,8.8,NW,Berawan,35.0,kering,2026-12-20
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-20 19:00:00,26,95,0.0,98,5.2,NW,Hujan Ringan,31.5,kering,2026-12-20
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-20 22:00:00,25,98,0.0,100,4.8,W,Hujan Ringan,30.3,kering,2026-12-20
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 01:00:00,25,97,0.0,100,6.3,SW,Berawan,29.9,kering,2026-12-21
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 04:00:00,25,97,0.0,100,7.3,W,Berawan,29.7,kering,2026-12-21
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 07:00:00,25,95,0.0,100,9.4,W,Berawan,29.1,kering,2026-12-21
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 10:00:00,28,84,0.0,100,9.3,W,Berawan,32.6,kering,2026-12-21
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 13:00:00,30,78,0.0,100,9.7,W,Berawan,35.0,kering,2026-12-21
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 16:00:00,26,94,0.0,100,10.4,W,Hujan Ringan,30.4,kering,2026-12-21
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 19:00:00,26,96,0.0,100,4.8,W,Hujan Ringan,31.7,kering,2026-12-21
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 22:00:00,26,97,0.0,100,8.6,W,Berawan,31.1,kering,2026-12-21
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 01:00:00,25,97,0.0,97,6.9,SW,Berawan,29.8,kering,2026-12-22
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 04:00:00,25,98,0.0,97,8.0,SW,Berawan,29.7,kering,2026-12-22
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 07:00:00,25,95,0.0,100,7.9,W,Berawan,29.4,kering,2026-12-22
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 10:00:00,29,77,0.0,100,7.9,W,Berawan,33.6,kering,2026-12-22
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 13:00:00,31,72,0.0,94,10.9,W,Berawan,35.5,kering,2026-12-22
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 16:00:00,29,83,0.0,100,10.9,W,Hujan Ringan,33.8,kering,2026-12-22
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 19:00:00,26,95,0.0,100,7.0,W,Hujan Ringan,31.1,kering,2026-12-22
-Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 22:00:00,25,97,0.0,96,7.0,W,Berawan,29.7,kering,2026-12-22
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-20 07:00:00,24,97,0.0,100,3.8,SW,Berawan,28.8,kering,2026-12-20
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-20 10:00:00,27,81,0.0,100,5.4,NW,Berawan,31.5,kering,2026-12-20
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-20 13:00:00,29,78,0.0,96,8.2,W,Berawan,33.7,kering,2026-12-20
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-20 16:00:00,27,89,0.0,98,8.4,NW,Udara Kabur,31.8,kering,2026-12-20
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-20 19:00:00,26,96,0.0,99,3.7,NE,Udara Kabur,31.9,kering,2026-12-20
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-20 22:00:00,25,98,0.0,99,3.7,N,Berawan,30.5,kering,2026-12-20
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 01:00:00,25,97,0.0,100,2.9,N,Udara Kabur,30.5,kering,2026-12-21
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 04:00:00,24,97,0.0,100,4.7,N,Hujan Ringan,28.6,kering,2026-12-21
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 07:00:00,24,97,0.0,100,7.8,NW,Berawan,28.0,kering,2026-12-21
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 10:00:00,25,92,0.0,100,7.9,NW,Berawan,29.1,kering,2026-12-21
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 13:00:00,29,78,0.0,100,6.4,NW,Berawan,34.0,kering,2026-12-21
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 16:00:00,28,80,0.0,98,6.9,NW,Berawan,32.6,kering,2026-12-21
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 19:00:00,26,96,0.0,98,6.6,S,Berawan,31.3,kering,2026-12-21
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 22:00:00,25,97,0.0,100,6.1,N,Udara Kabur,29.9,kering,2026-12-21
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 01:00:00,24,98,0.0,100,4.5,NE,Berawan,28.7,kering,2026-12-22
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 04:00:00,24,98,0.0,93,5.9,W,Berawan,28.5,kering,2026-12-22
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 07:00:00,24,96,0.0,72,9.5,W,Hujan Ringan,27.6,kering,2026-12-22
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 10:00:00,29,76,0.0,75,9.5,W,Cerah Berawan,33.2,kering,2026-12-22
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 13:00:00,31,70,0.0,61,8.3,W,Cerah Berawan,35.7,kering,2026-12-22
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 16:00:00,30,72,0.0,48,8.3,W,Cerah,34.4,kering,2026-12-22
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 19:00:00,25,96,0.0,92,9.2,N,Berawan,29.2,kering,2026-12-22
-Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 22:00:00,24,98,0.0,98,9.2,N,Hujan Ringan,27.8,kering,2026-12-22
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-20 07:00:00,25,96,0.0,85,6.3,NE,Hujan Ringan,29.8,kering,2026-12-20
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-20 10:00:00,29,79,0.0,70,5.5,N,Cerah Berawan,34.3,kering,2026-12-20
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-20 13:00:00,31,77,0.0,85,1.6,W,Cerah Berawan,38.1,kering,2026-12-20
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-20 16:00:00,28,95,0.0,85,4.9,W,Hujan Petir,34.9,kering,2026-12-20
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-20 19:00:00,26,98,0.0,85,1.9,N,Cerah Berawan,32.5,kering,2026-12-20
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-20 22:00:00,25,99,0.0,85,2.9,NE,Cerah Berawan,30.8,kering,2026-12-20
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 01:00:00,25,99,0.0,85,2.4,NE,Cerah Berawan,30.9,kering,2026-12-21
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 04:00:00,25,99,0.0,85,4.3,NW,Cerah Berawan,30.5,kering,2026-12-21
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 07:00:00,25,94,0.0,85,5.4,N,Cerah Berawan,29.7,kering,2026-12-21
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 10:00:00,29,81,0.0,85,5.9,N,Cerah Berawan,34.5,kering,2026-12-21
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 13:00:00,31,74,0.0,85,5.9,NW,Cerah Berawan,36.8,kering,2026-12-21
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 16:00:00,28,92,0.0,85,4.9,NW,Hujan Ringan,34.5,kering,2026-12-21
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 19:00:00,26,96,0.0,85,4.1,S,Cerah Berawan,31.8,kering,2026-12-21
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 22:00:00,25,98,0.0,85,3.4,S,Cerah Berawan,30.6,kering,2026-12-21
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 01:00:00,25,97,0.0,46,0.7,SE,Cerah,31.0,kering,2026-12-22
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 04:00:00,24,99,0.0,85,4.3,N,Cerah Berawan,28.9,kering,2026-12-22
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 07:00:00,25,98,0.0,85,4.6,NE,Cerah Berawan,30.3,kering,2026-12-22
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 10:00:00,30,74,0.0,57,4.6,NE,Cerah,35.4,kering,2026-12-22
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 13:00:00,32,61,0.0,85,2.2,W,Cerah Berawan,37.1,kering,2026-12-22
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 16:00:00,29,80,0.0,86,2.2,W,Cerah Berawan,35.1,kering,2026-12-22
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 19:00:00,26,97,0.0,85,7.7,SW,Cerah Berawan,31.2,kering,2026-12-22
-Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 22:00:00,25,95,0.0,88,7.7,SW,Cerah Berawan,29.4,kering,2026-12-22
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-20 07:00:00,27,88,0.0,96,4.5,S,Berawan,32.4,kering,2026-12-20
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-20 10:00:00,29,78,0.0,88,9.0,W,Cerah Berawan,33.5,kering,2026-12-20
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-20 13:00:00,29,81,0.0,100,9.2,W,Hujan Ringan,33.9,kering,2026-12-20
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-20 16:00:00,29,81,0.0,99,5.8,W,Hujan Ringan,34.5,kering,2026-12-20
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-20 19:00:00,27,92,0.0,99,4.2,W,Hujan Ringan,33.0,kering,2026-12-20
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-20 22:00:00,27,92,0.0,100,4.5,SE,Hujan Ringan,32.9,kering,2026-12-20
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 01:00:00,26,94,0.0,100,1.6,SW,Berawan,32.1,kering,2026-12-21
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 04:00:00,26,94,0.0,100,2.8,SW,Berawan,31.9,kering,2026-12-21
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 07:00:00,26,91,0.0,99,4.3,SE,Berawan,31.2,kering,2026-12-21
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 10:00:00,28,81,0.0,97,8.0,NW,Berawan,32.5,kering,2026-12-21
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 13:00:00,28,83,0.0,98,6.6,W,Hujan Ringan,33.0,kering,2026-12-21
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 16:00:00,27,89,0.0,100,3.8,W,Hujan Ringan,32.7,kering,2026-12-21
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 19:00:00,26,94,0.0,100,5.3,SW,Hujan Ringan,31.4,kering,2026-12-21
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 22:00:00,26,95,0.0,100,1.1,S,Hujan Ringan,32.3,kering,2026-12-21
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 01:00:00,26,93,0.0,99,4.6,S,Berawan,31.4,kering,2026-12-22
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 04:00:00,26,93,0.0,100,0.7,SE,Berawan,32.1,kering,2026-12-22
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 07:00:00,26,92,0.0,93,5.7,NE,Berawan,31.1,kering,2026-12-22
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 10:00:00,29,78,0.0,99,5.7,NE,Berawan,34.2,kering,2026-12-22
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 13:00:00,29,82,0.0,100,4.8,NW,Berawan,34.9,kering,2026-12-22
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 16:00:00,26,91,0.0,100,4.8,NW,Hujan Ringan,31.1,kering,2026-12-22
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 19:00:00,26,95,0.0,100,7.0,E,Hujan Ringan,31.1,kering,2026-12-22
-Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 22:00:00,25,93,0.0,100,7.0,E,Berawan,29.3,kering,2026-12-22
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-20 07:00:00,26,94,0.0,96,2.3,SW,Berawan,31.9,kering,2026-12-20
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-20 10:00:00,31,73,0.0,70,6.3,NW,Cerah Berawan,36.6,kering,2026-12-20
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-20 13:00:00,32,71,0.0,100,0.5,SW,Berawan,39.0,kering,2026-12-20
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-20 16:00:00,27,90,0.0,100,4.1,SW,Hujan Petir,32.8,kering,2026-12-20
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-20 19:00:00,26,96,0.0,99,6.9,SW,Hujan Sedang,31.3,kering,2026-12-20
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-20 22:00:00,26,95,0.0,98,3.5,W,Berawan,31.8,kering,2026-12-20
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 01:00:00,25,97,0.0,99,5.1,W,Berawan,30.1,kering,2026-12-21
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 04:00:00,25,97,0.0,99,5.5,SW,Berawan,30.0,kering,2026-12-21
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 07:00:00,27,89,0.0,96,4.7,SW,Berawan,32.5,kering,2026-12-21
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 10:00:00,30,74,0.0,100,9.6,SW,Berawan,34.5,kering,2026-12-21
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 13:00:00,28,85,0.0,100,7.7,SW,Hujan Ringan,33.1,kering,2026-12-21
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 16:00:00,26,96,0.0,100,7.7,NW,Hujan Sedang,31.1,kering,2026-12-21
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 19:00:00,25,97,0.0,100,3.4,W,Hujan Ringan,30.4,kering,2026-12-21
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 22:00:00,25,97,0.0,100,7.6,SW,Berawan,29.6,kering,2026-12-21
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 01:00:00,25,97,0.0,96,6.7,W,Berawan,29.8,kering,2026-12-22
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 04:00:00,25,96,0.0,100,7.3,SW,Berawan,29.6,kering,2026-12-22
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 07:00:00,26,90,0.0,98,8.2,SW,Berawan,30.4,kering,2026-12-22
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 10:00:00,31,72,0.0,78,8.2,SW,Cerah Berawan,36.0,kering,2026-12-22
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 13:00:00,29,80,0.0,100,8.4,S,Udara Kabur,33.9,kering,2026-12-22
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 16:00:00,27,92,0.0,100,8.4,S,Hujan Ringan,32.2,kering,2026-12-22
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 19:00:00,26,96,0.0,100,2.5,N,Hujan Ringan,32.1,kering,2026-12-22
-Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 22:00:00,26,98,0.0,100,2.5,N,Udara Kabur,32.4,kering,2026-12-22
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 10:00:00,30,71,0.0,43,12.3,NW,Cerah,33.5,kering,2026-12-21
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 13:00:00,32,59,0.0,93,6.8,NW,Berawan,35.9,kering,2026-12-21
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 16:00:00,32,59,0.0,96,5.2,N,Berawan,36.2,kering,2026-12-21
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 19:00:00,28,82,0.0,99,6.5,NE,Berawan,32.9,kering,2026-12-21
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-21 22:00:00,27,86,0.0,100,2.5,NE,Berawan,32.6,kering,2026-12-21
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 01:00:00,26,87,0.0,100,9.7,NW,Berawan,29.7,kering,2026-12-22
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 04:00:00,26,89,0.0,100,16.0,NW,Berawan,28.7,kering,2026-12-22
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 07:00:00,26,87,0.0,100,13.1,NW,Berawan,29.1,kering,2026-12-22
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 10:00:00,30,69,0.0,90,16.6,NW,Cerah Berawan,32.4,kering,2026-12-22
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 13:00:00,32,62,0.0,61,16.2,NW,Cerah Berawan,34.5,kering,2026-12-22
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 16:00:00,30,71,0.0,69,9.1,N,Cerah Berawan,34.1,kering,2026-12-22
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 19:00:00,28,83,0.0,98,5.0,N,Berawan,33.3,kering,2026-12-22
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-22 22:00:00,27,86,0.0,100,7.7,NW,Berawan,31.6,kering,2026-12-22
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-23 01:00:00,26,87,0.0,70,5.3,NW,Cerah Berawan,30.6,kering,2026-12-23
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-23 04:00:00,26,87,0.0,64,11.7,NW,Cerah Berawan,29.3,kering,2026-12-23
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-23 07:00:00,27,85,0.0,56,11.3,NW,Cerah,30.8,kering,2026-12-23
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-23 10:00:00,31,65,0.0,30,11.4,NW,Cerah,34.4,kering,2026-12-23
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-23 13:00:00,32,59,0.0,98,1.7,SE,Berawan,36.9,kering,2026-12-23
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-23 16:00:00,31,64,0.0,99,1.7,SE,Berawan,36.1,kering,2026-12-23
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-23 19:00:00,28,85,0.0,94,3.6,NW,Berawan,33.9,kering,2026-12-23
+Ambon,Maluku,Nusaniwe,Nusaniwe,81.71.01.1006,2026-12-23 22:00:00,26,90,0.0,40,3.6,NW,Cerah,31.3,kering,2026-12-23
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 09:00:00,29,80,0.0,32,14.6,NW,Cerah,32.7,kering,2026-12-21
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 12:00:00,31,69,0.0,44,11.4,N,Cerah,35.0,kering,2026-12-21
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 15:00:00,29,84,0.0,98,17.7,NE,Hujan Ringan,32.6,kering,2026-12-21
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 18:00:00,28,86,0.0,31,7.5,NE,Cerah,33.2,kering,2026-12-21
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-21 21:00:00,28,90,0.0,93,6.1,SW,Berawan,34.0,kering,2026-12-21
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 00:00:00,26,93,0.0,100,7.4,W,Hujan Ringan,30.8,kering,2026-12-22
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 03:00:00,26,95,0.0,100,8.8,W,Berawan,30.8,kering,2026-12-22
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 06:00:00,26,95,0.0,100,8.0,W,Berawan,31.0,kering,2026-12-22
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 09:00:00,28,84,0.0,98,8.0,NW,Berawan,32.9,kering,2026-12-22
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 12:00:00,31,69,0.0,56,9.1,NW,Cerah,35.4,kering,2026-12-22
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 15:00:00,26,92,0.0,96,16.6,SE,Hujan Ringan,28.9,kering,2026-12-22
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 18:00:00,26,91,0.0,100,6.1,N,Hujan Ringan,30.9,kering,2026-12-22
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-22 21:00:00,26,94,0.0,100,7.7,W,Hujan Ringan,30.9,kering,2026-12-22
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-23 00:00:00,26,94,0.0,96,5.0,W,Berawan,31.4,kering,2026-12-23
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-23 03:00:00,26,94,0.0,100,8.3,NW,Berawan,30.8,kering,2026-12-23
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-23 06:00:00,25,95,0.0,100,12.0,NW,Berawan,28.6,kering,2026-12-23
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-23 09:00:00,27,86,0.0,100,9.9,NW,Berawan,31.2,kering,2026-12-23
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-23 12:00:00,29,74,0.0,97,11.4,NE,Berawan,32.5,kering,2026-12-23
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-23 15:00:00,27,89,0.0,92,11.4,NE,Berawan,31.2,kering,2026-12-23
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-23 18:00:00,27,91,0.0,99,8.2,SW,Berawan,32.1,kering,2026-12-23
+Balikpapan,Kalimantan Timur,Balikpapan Timur,Manggar,64.71.01.1001,2026-12-23 21:00:00,26,93,0.0,100,8.2,SW,Berawan,30.7,kering,2026-12-23
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 08:00:00,26,90,0.0,51,7.8,E,Cerah,30.4,kering,2026-12-21
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 11:00:00,29,74,0.0,38,10.3,NE,Cerah,32.7,kering,2026-12-21
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 14:00:00,29,75,0.0,30,16.1,NE,Cerah,31.8,kering,2026-12-21
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 17:00:00,28,81,0.0,99,15.4,N,Berawan,31.1,kering,2026-12-21
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 20:00:00,27,86,0.0,95,6.5,NE,Berawan,31.8,kering,2026-12-21
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-21 23:00:00,26,89,0.0,39,4.1,E,Cerah,31.0,kering,2026-12-21
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 02:00:00,24,95,0.0,42,4.3,SE,Cerah,28.5,kering,2026-12-22
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 05:00:00,24,94,0.0,48,8.0,NE,Cerah,27.7,kering,2026-12-22
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 08:00:00,25,91,0.0,85,8.4,E,Cerah Berawan,28.9,kering,2026-12-22
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 11:00:00,29,73,0.0,26,11.6,NE,Cerah,32.4,kering,2026-12-22
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 14:00:00,30,74,0.0,84,9.8,NE,Cerah Berawan,34.4,kering,2026-12-22
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 17:00:00,29,76,0.0,95,9.8,NE,Berawan,33.1,kering,2026-12-22
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 20:00:00,27,86,0.0,70,4.3,E,Cerah Berawan,32.3,kering,2026-12-22
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-22 23:00:00,25,90,0.0,17,4.3,E,Cerah,29.5,kering,2026-12-22
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-23 02:00:00,25,91,0.0,19,4.6,E,Cerah,29.6,kering,2026-12-23
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-23 05:00:00,25,91,0.0,82,10.6,NE,Cerah Berawan,28.4,kering,2026-12-23
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-23 08:00:00,25,90,0.0,80,9.6,E,Cerah Berawan,28.5,kering,2026-12-23
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-23 11:00:00,30,71,0.0,44,5.7,E,Cerah,34.8,kering,2026-12-23
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-23 14:00:00,30,73,0.0,56,5.7,E,Hujan Ringan,35.1,kering,2026-12-23
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-23 17:00:00,29,78,0.0,59,3.0,SE,Hujan Ringan,34.7,kering,2026-12-23
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-23 20:00:00,27,87,0.0,98,3.0,SE,Berawan,32.6,kering,2026-12-23
+Banda Aceh,Aceh,Baiturrahman,Kampung Baru,11.71.01.2001,2026-12-23 23:00:00,26,89,0.0,88,3.7,SE,Cerah Berawan,31.1,kering,2026-12-23
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 08:00:00,26,89,0.0,99,5.2,NW,Berawan,30.8,kering,2026-12-21
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 11:00:00,27,88,0.0,100,3.9,NW,Hujan Sedang,32.6,kering,2026-12-21
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 14:00:00,26,93,0.0,100,7.0,SE,Hujan Petir,30.9,kering,2026-12-21
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 17:00:00,26,93,0.0,99,2.4,SE,Hujan Petir,31.8,kering,2026-12-21
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 20:00:00,25,96,0.0,100,0.7,NW,Hujan Ringan,30.9,kering,2026-12-21
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-21 23:00:00,25,97,0.0,100,1.0,E,Hujan Petir,30.9,kering,2026-12-21
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 02:00:00,24,98,0.0,100,1.6,NE,Hujan Ringan,29.3,kering,2026-12-22
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 05:00:00,24,97,0.0,100,1.6,NE,Udara Kabur,29.2,kering,2026-12-22
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 08:00:00,25,94,0.0,100,4.2,E,Berawan,30.0,kering,2026-12-22
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 11:00:00,27,87,0.0,100,5.6,SE,Hujan Sedang,32.1,kering,2026-12-22
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 14:00:00,26,89,0.0,100,3.8,SW,Hujan Petir,31.1,kering,2026-12-22
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 17:00:00,26,92,0.0,100,2.9,SE,Berawan,31.6,kering,2026-12-22
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 20:00:00,25,96,0.0,100,1.2,E,Udara Kabur,30.8,kering,2026-12-22
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-22 23:00:00,25,95,0.0,99,2.1,SE,Berawan,30.5,kering,2026-12-22
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-23 02:00:00,25,96,0.0,98,1.2,NE,Berawan,30.8,kering,2026-12-23
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-23 05:00:00,24,97,0.0,100,2.7,NE,Hujan Ringan,29.0,kering,2026-12-23
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-23 08:00:00,25,95,0.0,100,3.0,NE,Hujan Ringan,30.3,kering,2026-12-23
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-23 11:00:00,29,76,0.0,96,7.6,S,Hujan Petir,33.5,kering,2026-12-23
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-23 14:00:00,28,85,0.0,98,7.6,S,Petir,33.1,kering,2026-12-23
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-23 17:00:00,27,85,0.0,99,5.4,SE,Berawan,31.9,kering,2026-12-23
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-23 20:00:00,26,92,0.0,99,5.4,SE,Berawan,31.1,kering,2026-12-23
+Bandar Lampung,Lampung,Kedaton,Kedaton,18.71.01.1003,2026-12-23 23:00:00,25,93,0.0,98,2.3,N,Udara Kabur,30.2,kering,2026-12-23
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 08:00:00,24,83,0.0,96,3.1,N,Berawan,27.5,kering,2026-12-21
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 11:00:00,29,71,0.0,99,6.1,S,Hujan Ringan,33.2,kering,2026-12-21
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 14:00:00,28,88,0.0,99,8.2,W,Hujan Ringan,33.3,kering,2026-12-21
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 17:00:00,26,96,0.0,100,3.6,NW,Hujan Ringan,31.9,kering,2026-12-21
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 20:00:00,24,96,0.0,100,1.4,NW,Berawan,29.2,kering,2026-12-21
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-21 23:00:00,22,96,0.0,100,1.3,S,Berawan,26.1,kering,2026-12-21
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 02:00:00,20,93,0.0,99,3.5,NW,Berawan,22.5,kering,2026-12-22
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 05:00:00,20,91,0.0,97,3.0,NW,Berawan,22.4,kering,2026-12-22
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 08:00:00,23,80,0.0,97,2.5,NW,Berawan,25.9,kering,2026-12-22
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 11:00:00,28,60,0.0,99,4.9,W,Berawan,30.5,kering,2026-12-22
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 14:00:00,30,52,0.0,99,11.6,W,Berawan,31.0,kering,2026-12-22
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 17:00:00,27,73,0.0,80,17.1,W,Cerah Berawan,28.2,kering,2026-12-22
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 20:00:00,23,84,0.0,93,5.7,NW,Berawan,25.7,kering,2026-12-22
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-22 23:00:00,20,87,0.0,86,0.8,NW,Cerah Berawan,22.5,kering,2026-12-22
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-23 02:00:00,19,78,0.0,93,3.1,N,Berawan,20.0,kering,2026-12-23
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-23 05:00:00,19,75,0.0,99,4.1,N,Berawan,19.6,kering,2026-12-23
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-23 08:00:00,23,66,0.0,98,3.6,N,Berawan,24.4,kering,2026-12-23
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-23 11:00:00,28,56,0.0,92,12.9,W,Berawan,28.5,kering,2026-12-23
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-23 14:00:00,25,80,0.0,76,12.9,W,Hujan Ringan,26.8,kering,2026-12-23
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-23 17:00:00,23,90,0.0,99,1.5,N,Hujan Ringan,27.0,kering,2026-12-23
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-23 20:00:00,22,90,0.0,99,1.5,N,Berawan,25.5,kering,2026-12-23
+Bandung,Jawa Barat,Sukasari,Sukarasa,32.73.01.1001,2026-12-23 23:00:00,22,93,0.0,100,0.1,SW,Berawan,26.1,kering,2026-12-23
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 09:00:00,26,90,0.0,99,6.7,W,Hujan Ringan,30.7,kering,2026-12-21
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 12:00:00,29,79,0.0,100,13.3,W,Berawan,32.8,kering,2026-12-21
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 15:00:00,30,81,0.0,100,13.9,SW,Berawan,34.6,kering,2026-12-21
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 18:00:00,28,85,0.0,100,14.0,SW,Berawan,31.8,kering,2026-12-21
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-21 21:00:00,28,92,0.0,96,8.9,W,Berawan,33.7,kering,2026-12-21
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 00:00:00,27,91,0.0,97,10.0,W,Berawan,31.7,kering,2026-12-22
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 03:00:00,27,91,0.0,63,11.6,W,Cerah Berawan,31.4,kering,2026-12-22
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 06:00:00,26,93,0.0,91,15.4,W,Hujan Ringan,29.3,kering,2026-12-22
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 09:00:00,28,83,0.0,100,13.6,W,Berawan,31.7,kering,2026-12-22
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 12:00:00,30,78,0.0,87,18.4,W,Cerah Berawan,33.3,kering,2026-12-22
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 15:00:00,30,81,0.0,100,15.4,SW,Berawan,34.3,kering,2026-12-22
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 18:00:00,29,85,0.0,99,16.4,SW,Berawan,33.0,kering,2026-12-22
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-22 21:00:00,27,87,0.0,100,13.7,W,Berawan,30.5,kering,2026-12-22
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-23 00:00:00,27,88,0.0,99,14.2,W,Berawan,30.6,kering,2026-12-23
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-23 03:00:00,26,92,0.0,99,11.3,W,Berawan,30.0,kering,2026-12-23
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-23 06:00:00,26,92,0.0,81,11.6,W,Cerah Berawan,29.9,kering,2026-12-23
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-23 09:00:00,29,82,0.0,62,13.4,W,Cerah Berawan,33.2,kering,2026-12-23
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-23 12:00:00,30,75,0.0,66,14.1,SW,Cerah Berawan,33.7,kering,2026-12-23
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-23 15:00:00,30,75,0.0,35,14.1,SW,Cerah,33.7,kering,2026-12-23
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-23 18:00:00,27,88,0.0,86,11.2,W,Cerah Berawan,31.1,kering,2026-12-23
+Denpasar,Bali,Denpasar Selatan,Serangan,51.71.01.1001,2026-12-23 21:00:00,27,90,0.0,71,11.2,W,Cerah Berawan,31.4,kering,2026-12-23
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 07:00:00,26,92,0.0,100,10.3,SW,Berawan,30.2,kering,2026-12-21
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 10:00:00,29,78,0.0,100,10.4,W,Berawan,33.3,kering,2026-12-21
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 13:00:00,30,75,0.0,100,10.6,W,Berawan,34.4,kering,2026-12-21
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 16:00:00,28,87,0.0,99,8.2,SW,Hujan Ringan,33.2,kering,2026-12-21
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 19:00:00,27,88,0.0,100,8.4,SW,Berawan,31.7,kering,2026-12-21
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-21 22:00:00,26,89,0.0,99,9.4,W,Berawan,30.0,kering,2026-12-21
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 01:00:00,26,90,0.0,100,12.1,SW,Berawan,29.6,kering,2026-12-22
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 04:00:00,25,88,0.0,100,10.5,SW,Berawan,28.1,kering,2026-12-22
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 07:00:00,26,86,0.0,100,9.0,SW,Berawan,29.8,kering,2026-12-22
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 10:00:00,29,77,0.0,100,9.9,W,Berawan,33.2,kering,2026-12-22
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 13:00:00,31,69,0.0,84,11.6,SW,Cerah Berawan,34.9,kering,2026-12-22
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 16:00:00,30,73,0.0,69,13.0,W,Cerah Berawan,33.7,kering,2026-12-22
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 19:00:00,28,80,0.0,97,14.4,SW,Berawan,31.1,kering,2026-12-22
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-22 22:00:00,27,82,0.0,98,11.6,SW,Berawan,30.4,kering,2026-12-22
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-23 01:00:00,26,85,0.0,99,10.9,SW,Berawan,29.3,kering,2026-12-23
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-23 04:00:00,26,87,0.0,83,12.6,SW,Cerah Berawan,29.2,kering,2026-12-23
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-23 07:00:00,26,86,0.0,87,9.9,SW,Cerah Berawan,29.6,kering,2026-12-23
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-23 10:00:00,30,69,0.0,65,9.9,SW,Cerah Berawan,33.7,kering,2026-12-23
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-23 13:00:00,29,76,0.0,97,13.5,SW,Berawan,32.4,kering,2026-12-23
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-23 16:00:00,28,84,0.0,99,13.5,SW,Hujan Ringan,31.8,kering,2026-12-23
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-23 19:00:00,27,86,0.0,100,9.2,SW,Hujan Ringan,31.3,kering,2026-12-23
+Jakarta Pusat,DKI Jakarta,Gambir,Gambir,31.71.01.1001,2026-12-23 22:00:00,26,89,0.0,100,9.2,SW,Berawan,30.1,kering,2026-12-23
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 10:00:00,27,78,0.0,81,3.4,E,Cerah Berawan,31.5,kering,2026-12-21
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 13:00:00,26,88,0.0,93,6.9,N,Hujan Ringan,30.4,kering,2026-12-21
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 16:00:00,26,83,0.0,97,8.5,NW,Berawan,29.5,kering,2026-12-21
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 19:00:00,25,91,0.0,90,5.4,NW,Cerah Berawan,29.4,kering,2026-12-21
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-21 22:00:00,25,92,0.0,93,4.0,W,Berawan,29.8,kering,2026-12-21
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 01:00:00,24,98,0.0,76,3.9,S,Cerah Berawan,28.9,kering,2026-12-22
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 04:00:00,23,97,0.0,69,4.4,N,Cerah Berawan,27.1,kering,2026-12-22
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 07:00:00,25,91,0.0,90,4.1,SE,Berawan,29.7,kering,2026-12-22
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 10:00:00,28,78,0.0,58,4.1,E,Cerah,32.9,kering,2026-12-22
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 13:00:00,27,82,0.0,57,7.3,N,Cerah,31.2,kering,2026-12-22
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 16:00:00,27,79,0.0,27,9.8,N,Cerah,30.4,kering,2026-12-22
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 19:00:00,25,90,0.0,67,4.4,NW,Cerah Berawan,29.5,kering,2026-12-22
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-22 22:00:00,25,90,0.0,74,2.3,N,Cerah Berawan,29.9,kering,2026-12-22
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-23 01:00:00,23,97,0.0,88,6.1,S,Cerah Berawan,26.8,kering,2026-12-23
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-23 04:00:00,24,91,0.0,90,7.9,S,Cerah Berawan,27.4,kering,2026-12-23
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-23 07:00:00,25,84,0.0,92,9.9,S,Berawan,27.8,kering,2026-12-23
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-23 10:00:00,29,65,0.0,54,7.9,SE,Cerah,32.0,kering,2026-12-23
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-23 13:00:00,29,67,0.0,16,7.3,N,Cerah,32.4,kering,2026-12-23
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-23 16:00:00,28,72,0.0,15,7.3,N,Cerah,31.5,kering,2026-12-23
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-23 19:00:00,25,91,0.0,25,3.5,N,Cerah,29.8,kering,2026-12-23
+Jayapura,Papua,Jayapura Utara,Gurabesi,91.71.01.1001,2026-12-23 22:00:00,25,92,0.0,96,3.5,N,Berawan,29.9,kering,2026-12-23
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 09:00:00,26,92,0.0,100,14.6,W,Hujan Ringan,29.3,kering,2026-12-21
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 12:00:00,28,89,0.0,100,21.8,W,Hujan Petir,30.8,kering,2026-12-21
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 15:00:00,30,84,0.0,99,27.8,NW,Hujan Petir,32.3,kering,2026-12-21
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 18:00:00,26,92,0.0,100,27.8,W,Hujan Petir,26.8,kering,2026-12-21
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-21 21:00:00,26,93,0.0,99,27.8,W,Hujan Ringan,26.9,kering,2026-12-21
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 00:00:00,25,94,0.0,100,27.8,NW,Hujan Ringan,25.4,kering,2026-12-22
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 03:00:00,25,93,0.0,73,27.8,NW,Hujan Ringan,25.3,kering,2026-12-22
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 06:00:00,25,95,0.0,100,27.8,NW,Hujan Ringan,25.5,kering,2026-12-22
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 09:00:00,26,91,0.0,100,18.5,W,Berawan,28.5,kering,2026-12-22
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 12:00:00,28,91,0.0,100,27.8,NW,Hujan Ringan,29.9,kering,2026-12-22
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 15:00:00,31,88,0.0,100,27.8,NW,Hujan Petir,34.6,kering,2026-12-22
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 18:00:00,26,91,0.0,100,27.8,NW,Hujan Petir,26.7,kering,2026-12-22
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-22 21:00:00,26,92,0.0,100,18.5,NW,Berawan,28.6,kering,2026-12-22
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-23 00:00:00,25,95,0.0,100,21.0,NW,Hujan Ringan,26.8,kering,2026-12-23
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-23 03:00:00,25,95,0.0,100,16.5,NW,Hujan Ringan,27.7,kering,2026-12-23
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-23 06:00:00,25,96,0.0,100,16.3,NW,Berawan,27.8,kering,2026-12-23
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-23 09:00:00,25,94,0.0,100,13.2,NW,Berawan,28.2,kering,2026-12-23
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-23 12:00:00,26,91,0.0,100,14.7,NW,Udara Kabur,29.2,kering,2026-12-23
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-23 15:00:00,25,95,0.0,100,14.7,NW,Hujan Ringan,28.0,kering,2026-12-23
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-23 18:00:00,25,95,0.0,100,12.1,NW,Hujan Ringan,28.5,kering,2026-12-23
+Kupang,Nusa Tenggara Timur,Maulafa,Maulafa,53.71.02.1002,2026-12-23 21:00:00,25,95,0.0,100,12.1,NW,Berawan,28.5,kering,2026-12-23
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 09:00:00,29,79,0.0,63,6.3,N,Hujan Ringan,34.2,kering,2026-12-21
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 12:00:00,29,79,0.0,62,18.9,W,Hujan Ringan,31.7,kering,2026-12-21
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 15:00:00,29,79,0.0,66,18.1,W,Hujan Ringan,31.9,kering,2026-12-21
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 18:00:00,28,82,0.0,77,13.6,NW,Hujan Ringan,31.6,kering,2026-12-21
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-21 21:00:00,27,86,0.0,88,9.6,NW,Hujan Ringan,31.2,kering,2026-12-21
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 00:00:00,27,85,0.0,95,6.2,NW,Hujan Ringan,31.8,kering,2026-12-22
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 03:00:00,27,86,0.0,94,9.8,N,Hujan Ringan,31.2,kering,2026-12-22
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 06:00:00,27,88,0.0,83,7.2,NW,Hujan Ringan,31.9,kering,2026-12-22
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 09:00:00,28,83,0.0,70,11.7,NW,Hujan Ringan,32.0,kering,2026-12-22
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 12:00:00,28,82,0.0,70,19.1,NW,Hujan Ringan,30.5,kering,2026-12-22
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 15:00:00,28,82,0.0,72,19.3,NW,Hujan Ringan,30.4,kering,2026-12-22
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 18:00:00,27,86,0.0,79,12.4,NW,Hujan Ringan,30.7,kering,2026-12-22
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-22 21:00:00,28,83,0.0,88,13.1,W,Hujan Ringan,31.8,kering,2026-12-22
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-23 00:00:00,28,83,0.0,95,13.9,W,Hujan Ringan,31.6,kering,2026-12-23
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-23 03:00:00,28,84,0.0,95,10.9,NW,Hujan Ringan,32.3,kering,2026-12-23
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-23 06:00:00,27,87,0.0,97,9.2,NW,Hujan Ringan,31.4,kering,2026-12-23
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-23 09:00:00,28,83,0.0,100,13.0,NW,Hujan Ringan,31.8,kering,2026-12-23
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-23 12:00:00,27,83,0.0,100,15.4,W,Hujan Ringan,29.7,kering,2026-12-23
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-23 15:00:00,28,82,0.0,100,15.4,W,Hujan Ringan,31.2,kering,2026-12-23
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-23 18:00:00,28,83,0.0,100,7.7,W,Hujan Ringan,32.8,kering,2026-12-23
+Makassar,Sulawesi Selatan,Mariso,Mariso,73.71.01.1006,2026-12-23 21:00:00,27,85,0.0,100,7.7,W,Hujan Ringan,31.5,kering,2026-12-23
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 09:00:00,29,75,0.0,96,2.6,NW,Berawan,34.4,kering,2026-12-21
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 12:00:00,30,74,0.0,96,8.3,NW,Berawan,34.7,kering,2026-12-21
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 15:00:00,30,77,0.0,99,8.3,N,Berawan,35.1,kering,2026-12-21
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 18:00:00,27,85,0.0,97,3.6,NE,Berawan,32.3,kering,2026-12-21
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-21 21:00:00,26,91,0.0,99,2.2,SE,Berawan,31.6,kering,2026-12-21
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 00:00:00,26,92,0.0,99,2.1,E,Berawan,31.8,kering,2026-12-22
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 03:00:00,25,92,0.0,86,4.8,SE,Cerah Berawan,29.7,kering,2026-12-22
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 06:00:00,25,92,0.0,51,4.8,E,Cerah,29.7,kering,2026-12-22
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 09:00:00,28,79,0.0,45,6.2,NE,Cerah,32.6,kering,2026-12-22
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 12:00:00,30,74,0.0,55,12.3,NE,Cerah,33.9,kering,2026-12-22
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 15:00:00,31,72,0.0,36,13.9,NE,Cerah,34.9,kering,2026-12-22
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 18:00:00,28,80,0.0,96,7.1,NE,Berawan,32.6,kering,2026-12-22
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-22 21:00:00,27,84,0.0,91,5.9,SE,Berawan,31.7,kering,2026-12-22
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-23 00:00:00,26,88,0.0,98,6.0,SE,Berawan,30.6,kering,2026-12-23
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-23 03:00:00,26,90,0.0,99,5.0,SE,Berawan,31.0,kering,2026-12-23
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-23 06:00:00,26,88,0.0,54,1.6,E,Cerah,31.4,kering,2026-12-23
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-23 09:00:00,29,78,0.0,56,4.5,NE,Cerah,34.4,kering,2026-12-23
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-23 12:00:00,30,76,0.0,99,6.1,NW,Berawan,35.4,kering,2026-12-23
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-23 15:00:00,30,80,0.0,96,6.1,NW,Berawan,36.0,kering,2026-12-23
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-23 18:00:00,28,87,0.0,100,2.5,SE,Berawan,34.3,kering,2026-12-23
+Manado,Sulawesi Utara,Bunaken,Molas,71.71.01.1001,2026-12-23 21:00:00,26,91,0.0,94,2.5,SE,Berawan,31.6,kering,2026-12-23
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 09:00:00,27,89,0.0,100,5.1,NW,Berawan,32.4,kering,2026-12-21
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 12:00:00,30,80,0.0,100,11.2,W,Berawan,35.0,kering,2026-12-21
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 15:00:00,30,81,0.0,100,12.2,W,Berawan,34.9,kering,2026-12-21
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 18:00:00,26,90,0.0,100,6.8,W,Berawan,30.6,kering,2026-12-21
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-21 21:00:00,26,93,0.0,93,9.0,N,Berawan,30.5,kering,2026-12-21
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 00:00:00,26,93,0.0,100,4.7,W,Berawan,31.4,kering,2026-12-22
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 03:00:00,25,92,0.0,97,3.3,W,Berawan,29.9,kering,2026-12-22
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 06:00:00,24,92,0.0,89,8.2,SW,Cerah Berawan,27.4,kering,2026-12-22
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 09:00:00,27,84,0.0,99,8.1,W,Berawan,31.3,kering,2026-12-22
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 12:00:00,31,78,0.0,100,11.6,SW,Hujan Ringan,36.3,kering,2026-12-22
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 15:00:00,31,81,0.0,100,10.3,SW,Berawan,37.0,kering,2026-12-22
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 18:00:00,26,86,0.0,100,13.7,NW,Berawan,28.8,kering,2026-12-22
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-22 21:00:00,26,90,0.0,99,2.0,W,Berawan,31.6,kering,2026-12-22
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-23 00:00:00,26,91,0.0,100,6.5,SW,Berawan,30.8,kering,2026-12-23
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-23 03:00:00,26,93,0.0,98,5.0,SW,Udara Kabur,31.3,kering,2026-12-23
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-23 06:00:00,25,94,0.0,69,2.0,NW,Cerah Berawan,30.4,kering,2026-12-23
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-23 09:00:00,27,88,0.0,74,5.5,SW,Cerah Berawan,32.3,kering,2026-12-23
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-23 12:00:00,30,75,0.0,72,16.4,W,Cerah Berawan,33.3,kering,2026-12-23
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-23 15:00:00,29,78,0.0,40,16.4,W,Cerah,32.1,kering,2026-12-23
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-23 18:00:00,26,88,0.0,97,1.3,SW,Berawan,31.5,kering,2026-12-23
+Mataram,Nusa Tenggara Barat,Ampenan,Ampenan Selatan,52.71.01.1004,2026-12-23 21:00:00,26,93,0.0,94,1.3,SW,Berawan,32.0,kering,2026-12-23
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 08:00:00,24,95,0.0,100,3.5,SW,Berawan,28.6,kering,2026-12-21
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 11:00:00,27,85,0.0,83,3.6,SW,Cerah Berawan,32.3,kering,2026-12-21
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 14:00:00,30,72,0.0,26,5.6,W,Cerah,35.0,kering,2026-12-21
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 17:00:00,30,70,0.0,12,4.7,W,Cerah,34.9,kering,2026-12-21
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 20:00:00,27,89,0.0,11,4.8,NW,Cerah,32.5,kering,2026-12-21
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-21 23:00:00,26,94,0.0,48,5.1,NW,Hujan Ringan,31.4,kering,2026-12-21
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 02:00:00,24,98,0.0,98,6.2,SE,Udara Kabur,28.4,kering,2026-12-22
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 05:00:00,24,97,0.0,94,5.9,SW,Berawan,28.4,kering,2026-12-22
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 08:00:00,25,93,0.0,62,7.6,W,Cerah Berawan,29.2,kering,2026-12-22
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 11:00:00,28,79,0.0,100,9.1,W,Berawan,32.1,kering,2026-12-22
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 14:00:00,30,73,0.0,87,6.4,W,Cerah Berawan,34.9,kering,2026-12-22
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 17:00:00,29,80,0.0,92,4.7,W,Berawan,34.6,kering,2026-12-22
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 20:00:00,25,96,0.0,87,4.1,NW,Cerah Berawan,30.2,kering,2026-12-22
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-22 23:00:00,25,96,0.0,87,8.5,SW,Cerah Berawan,29.4,kering,2026-12-22
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-23 02:00:00,24,99,0.0,100,0.7,S,Berawan,29.6,kering,2026-12-23
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-23 05:00:00,24,97,0.0,100,6.3,W,Berawan,28.3,kering,2026-12-23
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-23 08:00:00,25,92,0.0,99,8.5,W,Berawan,28.9,kering,2026-12-23
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-23 11:00:00,29,75,0.0,100,6.5,NW,Berawan,33.6,kering,2026-12-23
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-23 14:00:00,29,73,0.0,99,6.5,NW,Berawan,33.4,kering,2026-12-23
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-23 17:00:00,28,84,0.0,99,5.7,SW,Berawan,33.3,kering,2026-12-23
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-23 20:00:00,26,94,0.0,98,5.7,SW,Berawan,31.3,kering,2026-12-23
+Medan,Sumatera Utara,Medan Kota,Pasar Baru,12.71.01.1001,2026-12-23 23:00:00,24,97,0.0,99,2.3,SE,Berawan,29.1,kering,2026-12-23
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 08:00:00,26,87,0.0,100,5.0,N,Berawan,30.6,kering,2026-12-21
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 11:00:00,28,80,0.0,77,5.6,NW,Hujan Ringan,32.9,kering,2026-12-21
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 14:00:00,27,87,0.0,82,7.7,NE,Hujan Ringan,31.7,kering,2026-12-21
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 17:00:00,26,90,0.0,100,4.5,N,Hujan Ringan,31.1,kering,2026-12-21
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 20:00:00,26,88,0.0,100,5.0,NE,Berawan,30.8,kering,2026-12-21
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-21 23:00:00,26,87,0.0,100,4.6,NW,Berawan,30.7,kering,2026-12-21
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 02:00:00,25,91,0.0,77,3.5,NW,Cerah Berawan,29.8,kering,2026-12-22
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 05:00:00,25,87,0.0,48,3.0,N,Cerah,29.5,kering,2026-12-22
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 08:00:00,27,84,0.0,97,3.4,N,Berawan,32.2,kering,2026-12-22
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 11:00:00,26,87,0.0,99,3.6,W,Hujan Ringan,30.9,kering,2026-12-22
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 14:00:00,26,86,0.0,94,5.5,W,Berawan,30.4,kering,2026-12-22
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 17:00:00,27,84,0.0,87,3.3,NW,Cerah Berawan,32.2,kering,2026-12-22
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 20:00:00,26,88,0.0,100,1.1,W,Berawan,31.5,kering,2026-12-22
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-22 23:00:00,26,87,0.0,99,1.3,NW,Berawan,31.4,kering,2026-12-22
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-23 02:00:00,26,85,0.0,99,2.8,N,Berawan,30.9,kering,2026-12-23
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-23 05:00:00,25,87,0.0,87,2.5,N,Cerah Berawan,29.6,kering,2026-12-23
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-23 08:00:00,27,82,0.0,55,4.0,NE,Cerah,31.8,kering,2026-12-23
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-23 11:00:00,28,75,0.0,12,7.8,W,Cerah,31.8,kering,2026-12-23
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-23 14:00:00,28,75,0.0,66,7.8,W,Cerah Berawan,31.8,kering,2026-12-23
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-23 17:00:00,27,80,0.0,94,1.3,NW,Berawan,32.1,kering,2026-12-23
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-23 20:00:00,26,87,0.0,93,1.3,NW,Berawan,31.4,kering,2026-12-23
+Padang,Sumatera Barat,Padang Selatan,Belakang Pondok,13.71.01.1001,2026-12-23 23:00:00,26,87,0.0,99,3.1,N,Berawan,31.0,kering,2026-12-23
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 08:00:00,26,90,0.0,100,11.4,W,Berawan,29.7,kering,2026-12-21
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 11:00:00,30,80,0.0,100,12.2,W,Berawan,34.8,kering,2026-12-21
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 14:00:00,28,94,0.0,100,9.2,W,Hujan Sedang,33.9,kering,2026-12-21
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 17:00:00,26,94,0.0,100,8.7,W,Udara Kabur,30.7,kering,2026-12-21
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 20:00:00,26,97,0.0,100,7.0,W,Udara Kabur,31.4,kering,2026-12-21
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-21 23:00:00,26,98,0.0,100,4.2,W,Berawan,32.0,kering,2026-12-21
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 02:00:00,25,98,0.0,100,5.6,SW,Udara Kabur,30.1,kering,2026-12-22
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 05:00:00,25,98,0.0,100,6.3,SW,Udara Kabur,30.0,kering,2026-12-22
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 08:00:00,26,94,0.0,100,5.7,W,Berawan,31.3,kering,2026-12-22
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 11:00:00,29,83,0.0,100,9.7,W,Berawan,34.0,kering,2026-12-22
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 14:00:00,29,90,0.0,100,5.6,W,Hujan Sedang,35.8,kering,2026-12-22
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 17:00:00,26,95,0.0,100,4.9,W,Petir,31.6,kering,2026-12-22
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 20:00:00,26,97,0.0,100,4.6,S,Udara Kabur,31.8,kering,2026-12-22
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-22 23:00:00,26,98,0.0,100,3.1,SW,Berawan,32.2,kering,2026-12-22
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-23 02:00:00,25,98,0.0,100,7.3,W,Udara Kabur,29.8,kering,2026-12-23
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-23 05:00:00,25,98,0.0,100,7.4,W,Udara Kabur,29.8,kering,2026-12-23
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-23 08:00:00,26,91,0.0,99,5.1,W,Berawan,31.1,kering,2026-12-23
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-23 11:00:00,31,71,0.0,90,10.5,W,Berawan,35.4,kering,2026-12-23
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-23 14:00:00,33,71,0.0,79,10.5,W,Hujan Ringan,38.7,kering,2026-12-23
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-23 17:00:00,29,87,0.0,100,7.9,N,Hujan Ringan,34.9,kering,2026-12-23
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-23 20:00:00,25,96,0.0,88,7.9,N,Hujan Ringan,29.5,kering,2026-12-23
+Palembang,Sumatera Selatan,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,2026-12-23 23:00:00,25,97,0.0,96,8.7,NW,Hujan Ringan,29.4,kering,2026-12-23
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 08:00:00,25,94,0.0,65,4.6,W,Cerah Berawan,29.9,kering,2026-12-21
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 11:00:00,30,76,0.0,93,5.6,W,Berawan,35.5,kering,2026-12-21
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 14:00:00,30,73,0.0,80,4.2,NW,Cerah Berawan,35.4,kering,2026-12-21
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 17:00:00,30,75,0.0,80,3.6,NW,Cerah Berawan,35.8,kering,2026-12-21
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 20:00:00,26,93,0.0,78,5.9,NE,Hujan Ringan,31.1,kering,2026-12-21
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-21 23:00:00,24,97,0.0,82,6.0,N,Hujan Ringan,28.4,kering,2026-12-21
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 02:00:00,24,98,0.0,85,8.8,W,Cerah Berawan,27.9,kering,2026-12-22
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 05:00:00,24,98,0.0,78,7.2,W,Cerah Berawan,28.2,kering,2026-12-22
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 08:00:00,25,90,0.0,82,4.2,NW,Cerah Berawan,29.6,kering,2026-12-22
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 11:00:00,28,76,0.0,70,6.4,NW,Cerah Berawan,32.2,kering,2026-12-22
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 14:00:00,31,72,0.0,44,5.0,W,Cerah,36.7,kering,2026-12-22
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 17:00:00,28,87,0.0,93,5.7,NW,Hujan Ringan,33.7,kering,2026-12-22
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 20:00:00,26,97,0.0,75,0.8,SW,Cerah Berawan,32.6,kering,2026-12-22
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-22 23:00:00,25,98,0.0,89,4.3,NW,Cerah Berawan,30.4,kering,2026-12-22
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-23 02:00:00,24,98,0.0,85,3.1,W,Cerah Berawan,29.0,kering,2026-12-23
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-23 05:00:00,24,98,0.0,80,4.8,W,Cerah Berawan,28.7,kering,2026-12-23
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-23 08:00:00,25,92,0.0,79,6.3,NW,Cerah Berawan,29.4,kering,2026-12-23
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-23 11:00:00,26,90,0.0,85,9.5,NW,Cerah Berawan,30.1,kering,2026-12-23
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-23 14:00:00,30,73,0.0,81,9.5,NW,Cerah Berawan,34.3,kering,2026-12-23
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-23 17:00:00,27,92,0.0,92,4.4,NW,Berawan,32.9,kering,2026-12-23
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-23 20:00:00,26,97,0.0,84,4.4,NW,Cerah Berawan,31.9,kering,2026-12-23
+Pekanbaru,Riau,Sukajadi,Sukajadi,14.71.01.1007,2026-12-23 23:00:00,25,98,0.0,77,4.8,W,Cerah Berawan,30.3,kering,2026-12-23
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 08:00:00,27,87,0.0,89,3.0,NE,Cerah Berawan,32.6,kering,2026-12-21
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 11:00:00,31,72,0.0,88,11.3,N,Cerah Berawan,35.4,kering,2026-12-21
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 14:00:00,26,95,0.0,96,7.9,NW,Hujan Ringan,31.0,kering,2026-12-21
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 17:00:00,26,94,0.0,100,3.4,NW,Petir,31.7,kering,2026-12-21
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 20:00:00,26,97,0.0,100,1.2,S,Berawan,32.5,kering,2026-12-21
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-21 23:00:00,25,98,0.0,98,1.5,SE,Berawan,30.9,kering,2026-12-21
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 02:00:00,25,99,0.0,100,2.3,NE,Berawan,30.9,kering,2026-12-22
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 05:00:00,24,99,0.0,99,3.4,NE,Berawan,29.1,kering,2026-12-22
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 08:00:00,26,91,0.0,95,6.8,NE,Berawan,30.7,kering,2026-12-22
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 11:00:00,31,69,0.0,97,4.7,N,Berawan,36.3,kering,2026-12-22
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 14:00:00,31,65,0.0,98,5.5,W,Berawan,35.5,kering,2026-12-22
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 17:00:00,29,81,0.0,100,11.5,W,Berawan,33.4,kering,2026-12-22
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 20:00:00,27,90,0.0,100,5.8,SW,Berawan,32.4,kering,2026-12-22
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-22 23:00:00,26,94,0.0,99,3.5,W,Berawan,31.7,kering,2026-12-22
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-23 02:00:00,26,95,0.0,70,2.5,SW,Cerah Berawan,32.0,kering,2026-12-23
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-23 05:00:00,25,96,0.0,87,3.3,SW,Cerah Berawan,30.4,kering,2026-12-23
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-23 08:00:00,26,93,0.0,84,3.1,S,Cerah Berawan,31.7,kering,2026-12-23
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-23 11:00:00,30,78,0.0,100,9.2,W,Udara Kabur,35.1,kering,2026-12-23
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-23 14:00:00,28,86,0.0,98,9.2,W,Udara Kabur,32.9,kering,2026-12-23
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-23 17:00:00,26,92,0.0,85,2.5,N,Cerah Berawan,31.7,kering,2026-12-23
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-23 20:00:00,25,98,0.0,97,2.5,N,Berawan,30.7,kering,2026-12-23
+Pontianak,Kalimantan Barat,Pontianak Selatan,Benuamelayu Laut,61.71.01.1002,2026-12-23 23:00:00,25,99,0.0,100,4.4,SE,Udara Kabur,30.5,kering,2026-12-23
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 08:00:00,27,88,0.0,97,4.2,SE,Berawan,32.5,kering,2026-12-21
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 11:00:00,27,87,0.0,99,6.3,E,Hujan Ringan,32.0,kering,2026-12-21
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 14:00:00,28,85,0.0,99,8.8,W,Hujan Sedang,32.9,kering,2026-12-21
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 17:00:00,27,88,0.0,98,9.9,W,Hujan Ringan,31.4,kering,2026-12-21
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 20:00:00,26,95,0.0,95,5.5,S,Berawan,31.4,kering,2026-12-21
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-21 23:00:00,26,93,0.0,94,4.4,SE,Berawan,31.4,kering,2026-12-21
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 02:00:00,25,94,0.0,95,6.0,SE,Berawan,29.6,kering,2026-12-22
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 05:00:00,25,94,0.0,97,7.1,SE,Berawan,29.4,kering,2026-12-22
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 08:00:00,27,86,0.0,78,1.4,E,Cerah Berawan,32.8,kering,2026-12-22
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 11:00:00,30,75,0.0,100,8.2,NW,Berawan,34.9,kering,2026-12-22
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 14:00:00,28,85,0.0,100,2.6,NW,Hujan Ringan,34.1,kering,2026-12-22
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 17:00:00,26,93,0.0,99,2.7,S,Hujan Ringan,31.8,kering,2026-12-22
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 20:00:00,26,94,0.0,97,4.4,SE,Hujan Ringan,31.5,kering,2026-12-22
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-22 23:00:00,25,93,0.0,100,9.5,SE,Berawan,28.8,kering,2026-12-22
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-23 02:00:00,24,92,0.0,60,7.2,SE,Cerah,27.6,kering,2026-12-23
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-23 05:00:00,24,93,0.0,100,5.7,SE,Berawan,28.0,kering,2026-12-23
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-23 08:00:00,28,81,0.0,41,5.6,E,Cerah,33.0,kering,2026-12-23
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-23 11:00:00,30,72,0.0,54,7.0,NW,Cerah,34.7,kering,2026-12-23
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-23 14:00:00,30,73,0.0,100,7.0,NW,Hujan Ringan,34.8,kering,2026-12-23
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-23 17:00:00,28,82,0.0,100,6.9,E,Hujan Ringan,32.9,kering,2026-12-23
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-23 20:00:00,25,94,0.0,99,6.9,E,Hujan Ringan,29.5,kering,2026-12-23
+Semarang,Jawa Tengah,Semarang Tengah,Miroto,33.74.01.1001,2026-12-23 23:00:00,25,92,0.0,51,5.2,SE,Hujan Ringan,29.6,kering,2026-12-23
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 08:00:00,28,84,0.0,96,8.1,SW,Berawan,32.9,kering,2026-12-21
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 11:00:00,30,75,0.0,98,8.8,SW,Berawan,34.8,kering,2026-12-21
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 14:00:00,28,87,0.0,100,5.1,SE,Hujan Sedang,33.8,kering,2026-12-21
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 17:00:00,26,95,0.0,100,6.8,W,Hujan Ringan,31.2,kering,2026-12-21
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 20:00:00,26,98,0.0,100,4.2,W,Udara Kabur,32.0,kering,2026-12-21
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-21 23:00:00,25,97,0.0,100,5.2,SW,Berawan,30.1,kering,2026-12-21
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 02:00:00,25,97,0.0,91,8.0,SW,Berawan,29.6,kering,2026-12-22
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 05:00:00,25,96,0.0,94,7.8,SW,Berawan,29.5,kering,2026-12-22
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 08:00:00,28,85,0.0,98,6.3,SW,Berawan,33.3,kering,2026-12-22
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 11:00:00,30,75,0.0,100,4.6,SW,Hujan Ringan,35.6,kering,2026-12-22
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 14:00:00,28,88,0.0,100,3.5,SW,Hujan Ringan,34.3,kering,2026-12-22
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 17:00:00,26,96,0.0,100,6.0,W,Hujan Ringan,31.4,kering,2026-12-22
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 20:00:00,25,96,0.0,100,5.9,SW,Berawan,29.9,kering,2026-12-22
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-22 23:00:00,25,96,0.0,100,5.4,W,Berawan,30.0,kering,2026-12-22
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-23 02:00:00,24,95,0.0,96,7.4,W,Berawan,27.9,kering,2026-12-23
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-23 05:00:00,24,95,0.0,88,6.7,SW,Cerah Berawan,28.0,kering,2026-12-23
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-23 08:00:00,28,82,0.0,98,3.3,NW,Berawan,33.6,kering,2026-12-23
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-23 11:00:00,31,67,0.0,96,4.4,E,Berawan,36.0,kering,2026-12-23
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-23 14:00:00,29,77,0.0,90,4.4,E,Hujan Ringan,34.3,kering,2026-12-23
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-23 17:00:00,26,94,0.0,98,1.6,NW,Hujan Ringan,32.1,kering,2026-12-23
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-23 20:00:00,25,98,0.0,97,1.6,NW,Berawan,30.9,kering,2026-12-23
+Surabaya,Jawa Timur,Karang Pilang,Karang Pilang,35.78.01.1001,2026-12-23 23:00:00,25,98,0.0,97,3.4,W,Kabut/Asap,30.6,kering,2026-12-23
