@@ -1,10 +1,10 @@
 {
-  "dibuat_utc": "2026-12-23 01:28 UTC",
-  "periode_mulai": "23 Des 2026",
-  "periode_selesai": "25 Des 2026",
+  "dibuat_utc": "2026-12-24 01:34 UTC",
+  "periode_mulai": "24 Des 2026",
+  "periode_selesai": "26 Des 2026",
   "horizon_jam": 63,
   "jumlah_kota": 19,
-  "jumlah_slot": 403,
+  "jumlah_slot": 400,
   "terbasah": [
     "Ambon",
     0.0
@@ -14,13 +14,13 @@
     0.0
   ],
   "terpanas": [
-    "Palembang",
+    "Pontianak",
     34.0
   ],
   "terdingin": [
     "Bandung",
-    20.0
+    21.0
   ],
   "kota_tanpa_hujan": 19,
-  "peringatan": 3
+  "peringatan": 2
 }
