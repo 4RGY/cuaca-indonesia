@@ -1,20 +1,20 @@
 kota,provinsi,kecamatan,curah_total_mm,slot_hujan,slot_lebat,suhu_maks,suhu_min,suhu_terasa_maks,kelembapan_rata,angin_maks,kondisi_dominan,jumlah_slot,jam_hujan,selisih_suhu
-Ambon,Maluku,Nusaniwe,0.0,0,0,31,25,35.9,87.0,7.2,Berawan,21,0,6
-Balikpapan,Kalimantan Timur,Balikpapan Timur,0.0,0,0,30,25,34.1,87.0,19.4,Berawan,21,0,5
-Banda Aceh,Aceh,Baiturrahman,0.0,0,0,30,25,34.2,84.0,19.4,Cerah Berawan,22,0,5
-Bandar Lampung,Lampung,Kedaton,0.0,0,0,30,24,36.2,91.0,8.8,Berawan,21,0,6
-Bandung,Jawa Barat,Sukasari,0.0,0,0,28,20,30.3,78.0,14.0,Berawan,21,0,8
-Denpasar,Bali,Denpasar Selatan,0.0,0,0,33,26,34.8,86.0,34.0,Hujan Ringan,21,0,7
-Jakarta Pusat,DKI Jakarta,Gambir,0.0,0,0,31,26,35.4,80.0,15.3,Berawan,22,0,5
-Jayapura,Papua,Jayapura Utara,0.0,0,0,27,24,31.8,89.0,12.4,Cerah Berawan,21,0,3
-Kupang,Nusa Tenggara Timur,Maulafa,0.0,0,0,30,25,36.2,85.0,13.1,Cerah,21,0,5
-Makassar,Sulawesi Selatan,Mariso,0.0,0,0,29,26,34.1,83.0,13.2,Berawan,21,0,3
-Manado,Sulawesi Utara,Bunaken,0.0,0,0,32,24,38.6,85.0,7.9,Cerah Berawan,21,0,8
-Mataram,Nusa Tenggara Barat,Ampenan,0.0,0,0,30,25,35.7,87.0,10.5,Berawan,21,0,5
-Medan,Sumatera Utara,Medan Kota,0.0,0,0,30,24,35.2,89.0,7.1,Berawan,21,0,6
-Padang,Sumatera Barat,Padang Selatan,0.0,0,0,28,26,34.6,85.0,9.2,Cerah,21,0,2
-Palembang,Sumatera Selatan,Ilir Barat Dua,0.0,0,0,33,24,42.4,90.0,13.4,Berawan,21,0,9
-Pekanbaru,Riau,Sukajadi,0.0,0,0,29,24,33.2,91.0,13.3,Berawan,21,0,5
-Pontianak,Kalimantan Barat,Pontianak Selatan,0.0,0,0,34,25,43.8,92.0,10.4,Berawan,21,0,9
-Semarang,Jawa Tengah,Semarang Tengah,0.0,0,0,30,26,35.2,86.0,8.5,Berawan,21,0,4
-Surabaya,Jawa Timur,Karang Pilang,0.0,0,0,34,24,38.2,89.0,35.3,Berawan,21,0,10
+Ambon,Maluku,Nusaniwe,0.0,0,0,30,25,35.0,85.0,8.2,Berawan,20,0,5
+Balikpapan,Kalimantan Timur,Balikpapan Timur,0.0,0,0,30,25,34.7,87.0,16.6,Berawan,20,0,5
+Banda Aceh,Aceh,Baiturrahman,0.0,0,0,30,25,33.5,83.0,19.0,Berawan,21,0,5
+Bandar Lampung,Lampung,Kedaton,0.0,0,0,30,24,34.5,92.0,10.1,Hujan Ringan,21,0,6
+Bandung,Jawa Barat,Sukasari,0.0,0,0,31,19,35.2,81.0,10.0,Berawan,21,0,12
+Denpasar,Bali,Denpasar Selatan,0.0,0,0,31,25,36.6,85.0,7.5,Hujan Ringan,20,0,6
+Jakarta Pusat,DKI Jakarta,Gambir,0.0,0,0,31,25,35.3,81.0,11.5,Berawan,21,0,6
+Jayapura,Papua,Jayapura Utara,0.0,0,0,27,24,31.0,91.0,11.8,Cerah Berawan,20,0,3
+Kupang,Nusa Tenggara Timur,Maulafa,0.0,0,0,32,25,37.5,81.0,10.6,Cerah,20,0,7
+Makassar,Sulawesi Selatan,Mariso,0.0,0,0,30,26,33.9,84.0,12.2,Berawan,20,0,4
+Manado,Sulawesi Utara,Bunaken,0.0,0,0,30,25,35.2,83.0,9.4,Cerah Berawan,20,0,5
+Mataram,Nusa Tenggara Barat,Ampenan,0.0,0,0,31,25,34.0,88.0,27.8,Berawan,20,0,6
+Medan,Sumatera Utara,Medan Kota,0.0,0,0,30,24,35.5,89.0,7.2,Cerah Berawan,21,0,6
+Padang,Sumatera Barat,Padang Selatan,0.0,0,0,28,25,34.7,86.0,10.7,Berawan,21,0,3
+Palembang,Sumatera Selatan,Ilir Barat Dua,0.0,0,0,31,24,35.3,89.0,13.7,Berawan,21,0,7
+Pekanbaru,Riau,Sukajadi,0.0,0,0,30,24,34.6,91.0,9.9,Cerah Berawan,21,0,6
+Pontianak,Kalimantan Barat,Pontianak Selatan,0.0,0,0,32,24,39.6,94.0,10.0,Berawan,21,0,8
+Semarang,Jawa Tengah,Semarang Tengah,0.0,0,0,30,25,34.5,87.0,10.3,Berawan,21,0,5
+Surabaya,Jawa Timur,Karang Pilang,0.0,0,0,31,24,36.8,90.0,10.3,Hujan Ringan,21,0,7
