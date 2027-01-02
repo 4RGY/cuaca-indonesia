@@ -1,67 +1,58 @@
 # Prakiraan Cuaca Indonesia
 
-Analisis 19 kota, 399 slot prakiraan 3 jam (1 Jan 2027 sampai 3 Jan 2027). Sumber: API prakiraan cuaca BMKG. Dibuat 2027-01-01 01:56 UTC.
+Analisis 19 kota, 397 slot prakiraan 3 jam (2 Jan 2027 sampai 4 Jan 2027). Sumber: API prakiraan cuaca BMKG. Dibuat 2027-01-02 02:01 UTC.
 
 ## Angka kunci
 
 - Paling basah: **Ambon** dengan 0.0 mm dalam 63 jam.
 - Paling kering: **Surabaya** dengan 0.0 mm.
-- Suhu tertinggi: **Denpasar** 34 C.
-- Suhu terendah: **Bandung** 20 C.
-- Rentang suhu antar kota: 14.0 C (selisih harian rata-rata 6.6 C).
+- Suhu tertinggi: **Surabaya** 34 C.
+- Suhu terendah: **Bandung** 19 C.
+- Rentang suhu antar kota: 15.0 C (selisih harian rata-rata 6.7 C).
 - Kota tanpa hujan sama sekali: 19 dari 19.
 
 ## Ringkasan per kota
 
 | Kota | Hujan 63 jam (mm) | Jam hujan | Slot lebat | Suhu (C) | RH (%) | Angin maks (km/jam) | Kondisi dominan |
 |---|---|---|---|---|---|---|---|
-| Ambon | 0.0 | 0 | 0 | 25-31 | 81 | 12.2 | Berawan |
-| Balikpapan | 0.0 | 0 | 0 | 25-28 | 89 | 17.4 | Berawan |
-| Banda Aceh | 0.0 | 0 | 0 | 24-31 | 83 | 16.9 | Cerah |
-| Bandar Lampung | 0.0 | 0 | 0 | 23-30 | 90 | 9.7 | Cerah Berawan |
-| Bandung | 0.0 | 0 | 0 | 20-28 | 84 | 10.8 | Berawan |
-| Denpasar | 0.0 | 0 | 0 | 25-34 | 86 | 27.8 | Cerah |
-| Jakarta Pusat | 0.0 | 0 | 0 | 24-31 | 85 | 8.6 | Berawan |
-| Jayapura | 0.0 | 0 | 0 | 23-26 | 91 | 12.1 | Berawan |
-| Kupang | 0.0 | 0 | 0 | 25-34 | 84 | 37.0 | Cerah |
-| Makassar | 0.0 | 0 | 0 | 26-29 | 85 | 11.8 | Berawan |
-| Manado | 0.0 | 0 | 0 | 25-32 | 83 | 11.3 | Cerah Berawan |
-| Mataram | 0.0 | 0 | 0 | 24-32 | 86 | 18.5 | Cerah Berawan |
-| Medan | 0.0 | 0 | 0 | 23-30 | 90 | 7.0 | Berawan |
-| Padang | 0.0 | 0 | 0 | 26-29 | 84 | 8.8 | Berawan |
-| Palembang | 0.0 | 0 | 0 | 24-34 | 88 | 13.3 | Berawan |
-| Pekanbaru | 0.0 | 0 | 0 | 24-31 | 90 | 7.2 | Hujan Ringan |
-| Pontianak | 0.0 | 0 | 0 | 24-31 | 92 | 6.4 | Cerah Berawan |
-| Semarang | 0.0 | 0 | 0 | 25-30 | 86 | 9.2 | Berawan |
-| Surabaya | 0.0 | 0 | 0 | 24-34 | 89 | 26.2 | Berawan |
+| Ambon | 0.0 | 0 | 0 | 24-33 | 83 | 12.5 | Berawan |
+| Balikpapan | 0.0 | 0 | 0 | 25-30 | 86 | 16.7 | Berawan |
+| Banda Aceh | 0.0 | 0 | 0 | 25-30 | 82 | 18.0 | Berawan |
+| Bandar Lampung | 0.0 | 0 | 0 | 23-30 | 90 | 11.0 | Berawan |
+| Bandung | 0.0 | 0 | 0 | 19-31 | 86 | 10.4 | Berawan |
+| Denpasar | 0.0 | 0 | 0 | 26-33 | 86 | 9.4 | Berawan |
+| Jakarta Pusat | 0.0 | 0 | 0 | 24-30 | 85 | 9.5 | Berawan |
+| Jayapura | 0.0 | 0 | 0 | 24-27 | 91 | 13.0 | Berawan |
+| Kupang | 0.0 | 0 | 0 | 25-32 | 84 | 13.9 | Cerah |
+| Makassar | 0.0 | 0 | 0 | 25-29 | 83 | 15.5 | Berawan |
+| Manado | 0.0 | 0 | 0 | 24-30 | 81 | 13.4 | Berawan |
+| Mataram | 0.0 | 0 | 0 | 24-31 | 89 | 18.5 | Berawan |
+| Medan | 0.0 | 0 | 0 | 23-33 | 88 | 6.7 | Berawan |
+| Padang | 0.0 | 0 | 0 | 26-29 | 82 | 9.1 | Berawan |
+| Palembang | 0.0 | 0 | 0 | 24-30 | 90 | 10.5 | Berawan |
+| Pekanbaru | 0.0 | 0 | 0 | 24-31 | 87 | 11.6 | Hujan Ringan |
+| Pontianak | 0.0 | 0 | 0 | 24-33 | 89 | 8.7 | Berawan |
+| Semarang | 0.0 | 0 | 0 | 25-30 | 85 | 11.2 | Berawan |
+| Surabaya | 0.0 | 0 | 0 | 24-34 | 88 | 27.8 | Hujan Ringan |
 
 ## Kondisi yang diprediksi
 
 | Kondisi | Slot | Porsi (%) | Jumlah kota |
 |---|---|---|---|
-| Berawan | 159 | 39.8 | 19 |
-| Cerah Berawan | 87 | 21.8 | 18 |
-| Hujan Ringan | 73 | 18.3 | 18 |
-| Cerah | 64 | 16.0 | 15 |
-| Udara Kabur | 8 | 2.0 | 5 |
-| Hujan Petir | 4 | 1.0 | 4 |
-| Hujan Sedang | 2 | 0.5 | 2 |
-| Petir | 2 | 0.5 | 2 |
+| Berawan | 199 | 50.1 | 19 |
+| Cerah Berawan | 71 | 17.9 | 18 |
+| Hujan Ringan | 67 | 16.9 | 17 |
+| Cerah | 40 | 10.1 | 13 |
+| Udara Kabur | 12 | 3.0 | 6 |
+| Hujan Petir | 5 | 1.3 | 3 |
+| Petir | 2 | 0.5 | 1 |
+| Hujan Sedang | 1 | 0.3 | 1 |
 
 ## Peringatan dini
 
 Slot yang melewati ambang hujan lebat (>= 20 mm/3 jam), angin kencang (>= 30 km/jam), atau suhu ekstrem (>= 34 C):
 
-- **Kupang** 01 Jan 13:00: angin 37 km/jam, suhu 34 C (Berawan)
-- **Kupang** 02 Jan 13:00: angin 37 km/jam, suhu 34 C (Hujan Ringan)
-- **Denpasar** 01 Jan 13:00: suhu 34 C (Berawan)
-- **Denpasar** 02 Jan 13:00: suhu 34 C (Cerah)
-- **Denpasar** 03 Jan 13:00: suhu 34 C (Cerah Berawan)
-- **Surabaya** 02 Jan 12:00: suhu 34 C (Cerah Berawan)
-- **Kupang** 03 Jan 13:00: suhu 34 C (Berawan)
-- **Denpasar** 01 Jan 10:00: suhu 34 C (Cerah)
-- **Denpasar** 02 Jan 10:00: suhu 34 C (Cerah)
-- **Palembang** 02 Jan 12:00: suhu 34 C (Berawan)
+- **Surabaya** 04 Jan 12:00: suhu 34 C (Berawan)
 
 ## Gambar
 
